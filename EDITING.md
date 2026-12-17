@@ -74,13 +74,13 @@ For a competition report, use `content/projects/modeling/`, include a numeric `y
 
 ## Visitor summary
 
-The map loads `public/visitors.json`. Without that snapshot, totals are unavailable and the example markers are labeled as samples. To import real counts, enable the Analytics Data API, grant a Google service account Viewer access to the site’s GA4 property, and configure these GitHub Actions values.
+Both production sites use the same [live totals](https://yuruotao.com/api/visitors). The Netlify function stores the rolling counter in the site-wide Netlify Blobs store `visitor-totals`. Deploying new Markdown keeps the counts. Google Analytics credentials are optional and independent of this counter.
 
-- Repository variable `GA_PROPERTY_ID` holds the numeric property ID.
-- Repository secret `GA_READER_JSON` holds the service account JSON. Never commit it.
-- Repository variable `VITE_GA_ID` enables production measurement. The previous site used `G-87M9YQJFS2`. Disable duplicate browser history page views in GA4 enhanced measurement when using the router's manual page views.
+The homepage shows the current UTC day and the preceding 29 days. Each successful page navigation or reload in the Vue site counts as a page view. Changing language, switching themes, jumping between headings and refreshing the map do not add views. Local previews only read the public totals. The archived HTML pages are separate.
 
-Each deployment reads unique users and page views over the previous 30 complete days. Country counts drive the map. Totals come from a separate query so users visiting multiple countries count once. Run the Pages workflow manually to refresh between pushes. The website receives only the aggregate JSON. To supply your own snapshot, use `{"users":100,"views":170,"places":[{"id":"156","count":42}]}` with ISO numeric country codes.
+Unique visitors are estimates. Each browser on each domain generates a random ID that expires after 30 days. Clearing local storage, changing domains or using another browser can count someone again. The counter skips known bots and honors Do Not Track and Global Privacy Control. The app stores a one-way digest of that random ID, the last UTC day seen, a mobile flag and the most recent country or region. It drops expired rows on the next counted visit. It never saves raw IP addresses, phone numbers, precise coordinates, full user agents or browsing histories. Only aggregate counts leave the API.
+
+Run `node --test tests/visitors.test.js` for isolated tests. Opening the API in a browser is read-only. Region centers come from [World Countries](https://github.com/mledoze/countries) under [ODbL](https://opendatacommons.org/licenses/odbl/1-0/).
 
 ## Add a paper
 
@@ -139,10 +139,6 @@ Commit the manifest and the Markdown. A text-only edit just needs the Markdown c
 Visitors request the files through the site's own paths. Netlify retrieves them from Drive, verifies the bytes and caches them. Range requests and failed Drive requests use the verified build copy. GitHub Pages is static and uses those same build copies. The PDF reader and site icons are bundled locally. The CV is regenerated from Markdown for production.
 
 The download cache under `public/` is ignored by Git. The two build commands populate it automatically. A clean development setup needs Python 3, curl and Git as well as Node. For a separate backup folder, run `python3 scripts/prepare_drive.py ~/Downloads/website-yuruotao` with a new destination.
-
-## Visitor totals
-
-The map labels its markers as examples until a build has a real `public/visitors.json` snapshot. The GitHub Pages workflow can create one from GA4. Set the repository variables `VITE_GA_ID` (measurement ID) and `GA_PROPERTY_ID` (numeric property ID), and add a read-only service account's JSON as the Actions secret `GA_READER_JSON`. Keep credentials out of Git. Netlify builds separately and does not inherit GitHub secrets.
 
 ## Website archive
 

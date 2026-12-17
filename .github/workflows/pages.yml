@@ -40,16 +40,8 @@ jobs:
             public/images/portrait.png
           key: drive-${{ hashFiles('content/drive-assets.json') }}
       - run: python scripts/cv.py
-      - name: Read visitor totals when analytics is configured
-        env:
-          GA_PROPERTY_ID: ${{ vars.GA_PROPERTY_ID }}
-          GA_READER_JSON: ${{ secrets.GA_READER_JSON }}
-        run: |
-          if [ -n "$GA_PROPERTY_ID" ] && [ -n "$GA_READER_JSON" ]; then
-            python -m pip install google-auth requests pycountry
-            python scripts/visitors.py
-          fi
       - run: npm ci
+      - run: node --test tests/visitors.test.js
       - run: npm run build
         env:
           VITE_GA_ID: ${{ vars.VITE_GA_ID }}

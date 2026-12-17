@@ -1,16 +1,28 @@
-.map-box { position: relative; background: var(--surface); padding: 20px 24px; border-radius: 4px }
-.map-heading,.map-controls { display: flex; align-items: center; gap: 10px }
+.map-box { background: var(--surface); padding: 20px 24px; border-radius: 4px; min-width: 0 }
+.map-heading,.map-controls,.map-caption { display: flex; align-items: center; gap: 10px }
 .map-heading { font-size: 1rem; font-weight: 650; justify-content: space-between }
-.demo-tag,.map-caption { color: var(--muted); font-size: .78rem; font-weight: 450 }
-.world-map { width: 100%; display: block; margin: 15px 0; touch-action: pan-y }
+.map-period,.map-caption,.map-info { color: var(--muted); font-size: .8rem; font-weight: 450 }
+.visitor-totals { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; padding-top: 14px; margin-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: .84rem; line-height: 1.35 }
+.visitor-totals strong { display: block; margin-bottom: .15rem; font: 550 1.9rem/1.2 var(--display); font-variant-numeric: tabular-nums; color: var(--accent); overflow-wrap: anywhere }
+.world-map { width: 100%; display: block; margin: 15px 0 10px; touch-action: pan-y }
 .world-map.zoomed { cursor: grab; touch-action: none }
 .country { fill: var(--land); stroke: var(--surface); stroke-width: .6 }
 .marker-halo,.marker-core { fill: var(--accent) }
-.marker-halo { opacity: .22 }
+.marker-core { stroke: var(--surface); stroke-width: 1.2 }
+.marker-halo { opacity: .15 }
 .map-marker { cursor: pointer }
-.map-marker:hover .marker-halo { opacity: .5 }
-.map-controls { position: absolute; bottom: 14px; right: 18px; gap: 4px }
-.map-controls button { width: 30px; height: 30px; border: 1px solid var(--line); background: var(--bg) }
-.map-caption { padding-right: 65px }
-.visitor-totals { display: flex; gap: 12%; padding-top: 14px; margin-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem }
-.visitor-totals strong { display: block; font: 550 1.9rem/1.2 var(--display); color: var(--accent) }
+.map-marker[aria-pressed=true] .marker-halo,.map-marker:hover .marker-halo { opacity: .35 }
+.map-controls { margin-left: auto; gap: 4px }
+.map-controls button { width: 32px; height: 32px; border: 1px solid var(--line); background: var(--bg); font-size: 1rem; border-radius: 3px }
+.map-controls button:disabled { cursor: default; color: var(--muted); opacity: .55 }
+.map-caption select { padding: 4px 0; font: inherit; min-width: 0; max-width: 75%; color: var(--ink); background: var(--surface); border: none; cursor: pointer }
+.map-caption .link { margin-left: 6px }
+.map-info { font-size: .75rem; margin-top: .55rem }
+.map-info summary { width: fit-content; cursor: pointer }
+.map-info p { margin: .5rem 0 }
+.map-info a { text-decoration: underline; text-underline-offset: .2em }
+@media (max-width: 460px) {
+  .map-box { padding: 16px }
+  .visitor-totals { font-size: .77rem }
+  .visitor-totals strong { font-size: 1.65rem }
+}

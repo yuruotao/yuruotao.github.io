@@ -3,13 +3,16 @@ import { ViteSSG } from 'vite-ssg'
 import App from './App.vue'
 import Page from './Page.vue'
 import { pages } from './content'
+import { trackVisitors } from './visitors'
 import '@fontsource-variable/dm-sans'
 import '@fontsource-variable/source-serif-4'
 import './style.css'
 
 function analytics({ isClient, router }) {
+  if (!isClient) return
+  trackVisitors(router)
   const id = import.meta.env.VITE_GA_ID
-  if (!isClient || !import.meta.env.PROD || !/^G-[A-Z0-9]+$/.test(id)) return
+  if (!import.meta.env.PROD || !/^G-[A-Z0-9]+$/.test(id) || navigator.globalPrivacyControl || navigator.doNotTrack === '1') return
   const script = document.createElement('script')
   script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id
   script.async = true

@@ -1,4 +1,4 @@
-import { existsSync } from 'node:fs'
+import regions from 'world-countries'
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import { viteStaticCopy } from 'vite-plugin-static-copy'
@@ -102,7 +102,10 @@ function contentPlugin() {
 export default defineConfig({
   base,
   define: {
-    'import.meta.env.HAS_VISITORS': JSON.stringify(existsSync(new URL('./public/visitors.json', import.meta.url))),
+    // Only include the coordinate pairs in the lazy-loaded map bundle.
+    __REGION_CENTERS__: JSON.stringify(Object.fromEntries(
+      regions.map(({ cca2, latlng: [lat, lon] }) => [cca2, [lon, lat]]),
+    )),
   },
   plugins: [
     contentPlugin(), vue(),
