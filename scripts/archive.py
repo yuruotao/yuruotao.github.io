@@ -50,6 +50,25 @@ def legacy_link(match):
     return key + quotation + url + quotation
 
 
+def empty_project():
+    # The original repository contains three zero-byte project pages.
+    return f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archived project — Ruotao Yu</title>
+<style>
+:root {{ color-scheme: light dark }}
+body {{ max-width: 36rem; margin: 15vh auto; padding: 1.5rem; font: 1.1rem/1.65 system-ui, sans-serif }}
+a {{ color: #ad2330; text-underline-offset: .2em }}
+@media (prefers-color-scheme: dark) {{ a {{ color: #ff989e }} }}
+</style></head><body><main>
+<h1>Archived project</h1>
+<p>This page was empty in the original website. You can still browse the other projects.</p>
+<p><a href="{PREFIX}projects.html">Archived projects</a> ·
+<a href="{PREFIX.removesuffix(NAME + '/')}projects/">Current projects</a></p>
+</main></body></html>"""
+
+
 def build(source):
     if git(source, 'rev-parse', 'HEAD').decode().strip() != REV:
         raise ValueError('Unexpected archive revision')
@@ -66,11 +85,16 @@ def build(source):
         dst.parent.mkdir(exist_ok=True, parents=True)
         if src.suffix.lower() in ('.html', '.css', '.js', '.webmanifest'):
             text = src.read_text(encoding='utf-8', errors='replace')
+            if src.suffix == '.html' and not text.strip():
+                text = empty_project()
             # Root-relative references in the original site must stay inside the archive.
             text = re.sub(r'''(?i)(?P<quote>["']|url\()(?:https?://(?:www\.)?yuruotao(?:\.com|\.github\.io))?/(?!(?:/|old-yuruotao\.github\.io/))(?=(?:resources|products|wro|html_files|content_files|update)/|[a-z_]+\.html|["'])''',
                           lambda m: m['quote'] + PREFIX, text)
             if src.suffix == '.html':
                 text = re.sub(r'''(?i)(\b(?:href|src)\s*=\s*)(["'])([^"']*)\2''', legacy_link, text)
+                # The old template used the site root as a placeholder image URL.
+                text = re.sub(r'''(?i)<img\b[^>]*\s(?:data-)?src\s*=\s*["'](?:''' +
+                              re.escape(PREFIX) + r'''|/article png file)["'][^>]*>''', '', text)
                 text = re.sub(r'(?i)<head(\s[^>]*)?>', lambda m: m[0] + '<meta name="robots" content="noindex">', text, count=1)
             dst.write_text(text, encoding='utf-8')
         else:

@@ -140,6 +140,10 @@ Visitors request the files through the site's own paths. Netlify retrieves them 
 
 The download cache under `public/` is ignored by Git. The two build commands populate it automatically. A clean development setup needs Python 3, curl and Git as well as Node. For a separate backup folder, run `python3 scripts/prepare_drive.py ~/Downloads/website-yuruotao` with a new destination.
 
+## Visitor totals
+
+The map labels its markers as examples until a build has a real `public/visitors.json` snapshot. The GitHub Pages workflow can create one from GA4. Set the repository variables `VITE_GA_ID` (measurement ID) and `GA_PROPERTY_ID` (numeric property ID), and add a read-only service account's JSON as the Actions secret `GA_READER_JSON`. Keep credentials out of Git. Netlify builds separately and does not inherit GitHub secrets.
+
 ## Website archive
 
 The Projects page links to `/old-yuruotao.github.io/`. The production build retrieves the pinned commit from the previous public repository and repairs its root-relative links for this subdirectory. The old files stay out of the new Git history. For an offline build, set `ARCHIVE_SOURCE` to an existing clean checkout of that commit.

@@ -24,6 +24,7 @@ const places = computed(() => {
   })
 })
 onMounted(async () => {
+  if (!import.meta.env.HAS_VISITORS) return
   try {
     const res = await fetch(import.meta.env.BASE_URL + 'visitors.json', { cache: 'no-cache' })
     if (!res.ok || !res.headers.get('content-type')?.includes('json')) return

@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs'
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import { viteStaticCopy } from 'vite-plugin-static-copy'
@@ -100,6 +101,9 @@ function contentPlugin() {
 
 export default defineConfig({
   base,
+  define: {
+    'import.meta.env.HAS_VISITORS': JSON.stringify(existsSync(new URL('./public/visitors.json', import.meta.url))),
+  },
   plugins: [
     contentPlugin(), vue(),
     // Keep the reader, fonts and worker local. No PDF code runs during prerendering.
