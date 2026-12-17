@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.DS_Store
+.vscode/
+
+# Google Drive originals and generated files
+/public/archive/
+/public/papers/
+/public/images/portrait.png
+/public/Ruotao-Yu-CV.pdf
+/public/visitors.json
+/src/assets/portrait.jpg
+.netlify/
+__pycache__/
+.env
+.env.*

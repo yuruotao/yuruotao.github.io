@@ -1,0 +1,872 @@
+{
+  "/Ruotao-Yu-CV.pdf": {
+    "bytes": 3084,
+    "id": "1vJHCK54DeXG9FgLzniBEsHKCRU4tVmIR",
+    "sha256": "72c8d23311c67d7e7355eb397714ac272744762d27a036f167826fc53aa4d708"
+  },
+  "/archive/certificates/2021CUMCM.pdf": {
+    "bytes": 951689,
+    "id": "1eJdF5aKH8yYBT7qaMdXof3E8bFwRQ9q6",
+    "sha256": "f214b8e65d22c0733c3f520e7a91d962ca4d7b058d09bc8a788ccb712e41c776"
+  },
+  "/archive/certificates/2021_english_contest.pdf": {
+    "bytes": 1132866,
+    "id": "1ZinG3zGv6B1r-rUX6Dyjn9wOJjn2QVaX",
+    "sha256": "00e2a8389e7301f52346cbdcbae916cdd85b35950c763e5a3f0bedba9dd86376"
+  },
+  "/archive/certificates/2021_math_contest.pdf": {
+    "bytes": 769004,
+    "id": "1D99wPiRsFGsa20VvPDOdOoWOSxMwMYBN",
+    "sha256": "8a8fc363920f0f333dc4b41cffa2653622e62a36fb388dee959c5548619d0e47"
+  },
+  "/archive/certificates/2022_english_contest.pdf": {
+    "bytes": 748090,
+    "id": "1X_QC0yUiv48llaFcuxy20iMo1jubGglw",
+    "sha256": "d05821f9f9dbbb2e798f132c8d68c3ab24ba409373910026f971d44d5afa9402"
+  },
+  "/archive/certificates/2022_math_contest.pdf": {
+    "bytes": 915687,
+    "id": "1UxekDlCNz7Bkv-0zPnX6Yq_l4A00f4I0",
+    "sha256": "cc58fdbfa5de9138735d63e8c96795539d5e8860bc20fa79e98672ffa39363f3"
+  },
+  "/archive/certificates/2023_english_contest.pdf": {
+    "bytes": 604262,
+    "id": "1q-Jex7TsESII3ejSTlliAaqyKiEaiOPS",
+    "sha256": "f74862f42b5109dfba7fee90a0b7d4503b5c97e75c013ebfbc1340b9309ccb58"
+  },
+  "/archive/certificates/21_century_cup.pdf": {
+    "bytes": 298614,
+    "id": "16lLRGqZnDs356he13XDh6i0MwYH2agSS",
+    "sha256": "fd862a672adab5ace7d4cb8ca7ca62c37659e723e24324cc097b3eb36c257870"
+  },
+  "/archive/certificates/CET4.pdf": {
+    "bytes": 134350,
+    "id": "1TZUtUXkzmr8xB7WmJAkznqV4eCTf0l8x",
+    "sha256": "9fc998093af29aa8f9da5f1176a5031f83e57c6c5647258427ca72b0b23accc9"
+  },
+  "/archive/certificates/CET6.pdf": {
+    "bytes": 401919,
+    "id": "1pVRu9MSTfezFi99TzYCC00Bs0Q71YZPy",
+    "sha256": "90666ddae1588bc2d7e5644366039985b369dc094d383500b1c6fc9125ce03b1"
+  },
+  "/archive/certificates/CGT4.pdf": {
+    "bytes": 533838,
+    "id": "1qw_beTfAOVuZ__TmieMb0KXdiI0Fj6g_",
+    "sha256": "0f098b5d8838b9b502de318b671b2ef1d8b231c8f7c4e992c80f13ade991a71a"
+  },
+  "/archive/certificates/ICAS.pdf": {
+    "bytes": 1091320,
+    "id": "1xTABrtRhlCk5bt42jhbKxLCVbGhWtkqV",
+    "sha256": "760f3f11a44ad7ff5e394dba8b3466a042fd8843e220fd97bf33e2e413d542ed"
+  },
+  "/archive/certificates/NCR_2_C.pdf": {
+    "bytes": 312353,
+    "id": "1ScApOPC6XrUNoSUN04QNVDfe5cbH-0Zy",
+    "sha256": "a3a1f75fc5b67ecae6326d0fda0627a932182402d7caf2b6d2d6b90d4cbb8264"
+  },
+  "/archive/certificates/NCR_2_py.pdf": {
+    "bytes": 313470,
+    "id": "1k4GrQCb52zcBc6GON4f0ZU3_2TwLy2UZ",
+    "sha256": "12928c29eabc965857148208ae76264f2b9e4beb2cbc17750a6dff910a5cbd1f"
+  },
+  "/archive/certificates/NHSMUN.pdf": {
+    "bytes": 633143,
+    "id": "1H8pAyhiiRfhHDbaafl1uyonNRkSHoDwm",
+    "sha256": "8f0ee66cd11eed9b7b60de295b4eae86d35a4510a4a1688b550ed51b2a9d2edb"
+  },
+  "/archive/certificates/NHSMUN_CHINA.pdf": {
+    "bytes": 1411145,
+    "id": "1ahBueBipX2XFMSr2AyVIppe1L_0V_wky",
+    "sha256": "881256400034cd944ce0b535f5d0fefe15b03ee3c3838cb327f17aeb69c2b648"
+  },
+  "/archive/certificates/euclid.pdf": {
+    "bytes": 380218,
+    "id": "1zoLjGmQQDoRsXnvZn6a0eKiQlG8Cn2g3",
+    "sha256": "801e39af77b5bfcec07c86a9fcbcdd77cecc3884a156f0f39c181441e4afb6a4"
+  },
+  "/archive/certificates/high_school_chem.pdf": {
+    "bytes": 440070,
+    "id": "1r3zfXb6YVziqo6wpXaQ6JcHITVC_aelp",
+    "sha256": "9e3088c4603206c52d80364d229c608bddda05ed2ede90f9f0f7f2c9ad580945"
+  },
+  "/archive/certificates/high_school_physics.pdf": {
+    "bytes": 885305,
+    "id": "1Dd_Nrtov-POJqPRC6NdLDRA8pP9S9Eur",
+    "sha256": "84d2ca9cfcc8913b39e8c67e126f39d335d12adbdd5591e55b5750c7ca1ce61b"
+  },
+  "/archive/epidemiology-1.rar": {
+    "bytes": 94994,
+    "id": "1qfzpLK4VgVoPi8OVB3_fqCqBhdjfOrc2",
+    "sha256": "49043e738335ffd09bdf6fad7388d170f3796106b1c0aa55914cbe6b6fb5e49f"
+  },
+  "/archive/epidemiology-2.rar": {
+    "bytes": 18322,
+    "id": "1BSFl5be-iJIUEV2XBVU2p_TC_WWYJBEA",
+    "sha256": "5cb9d2ec7db1f867e8f256bd7954a6c542479328234eb0ded7c0ef382b9aa6a0"
+  },
+  "/archive/grid-planning-1.rar": {
+    "bytes": 3107101,
+    "id": "1n9Mzu2Y-IsnUnSBVfrfY_u_jAiCmT4oa",
+    "sha256": "cadd64f2684207c41c0c9a11ec851777930e76a5427c7c9f877c4078b505e56a"
+  },
+  "/archive/higher-education-1.rar": {
+    "bytes": 972145,
+    "id": "1SZcJ5RooakKHXmm0nPZ5mX6omP99969P",
+    "sha256": "1921498d0dd5e0dbd5291d14ee7e8a3dfa65f559a99c1839ef8414165d1e09db"
+  },
+  "/archive/learn1/aircraft-pitch.pdf": {
+    "bytes": 1510604,
+    "id": "1ofyC9ah4QnB3GGJwEB9ih68Ci-pr45F7",
+    "sha256": "1382fac306ceee6e72e8ef612bf7ac7db9c0535d97f13910ebc3015d5af4f0f1"
+  },
+  "/archive/learn1/pitch-simulation.rar": {
+    "bytes": 51937,
+    "id": "14rVHYv-lRVflcN6KlYjuGESaHlJJsW1t",
+    "sha256": "bc4a577a7b5c72be6ecdbd16dc43609d71ece068341b827aea28ba163ae3899a"
+  },
+  "/archive/learn10/homework1.pdf": {
+    "bytes": 91605,
+    "id": "1hyT1D-aom9OX5nmN5sqkfdoiq-tHfMVA",
+    "sha256": "1ef10f89a9e35667c1ba2efc060e1872dc68a18698ebd0a1e6cba37c38ea6bbd"
+  },
+  "/archive/learn10/homework2.pdf": {
+    "bytes": 1446488,
+    "id": "1fjD23B9wWw_xnV6y5elJh8xq0LqlWHz_",
+    "sha256": "d7890e55310771fdeed77f338036efb38bc94a45ce6e6d48ff609f3ef268359a"
+  },
+  "/archive/learn10/homework3.pdf": {
+    "bytes": 424842,
+    "id": "1Adl38oE6834yuIfs_HLROmFS6n60hs95",
+    "sha256": "e170735ce874906f84800ff2a4919bab4e4b7bb5ccf7c55af2b628a15e1051e5"
+  },
+  "/archive/learn10/homework4.pdf": {
+    "bytes": 336421,
+    "id": "1VI1SAPM5SZX681tv26sYY9jdXZTOltwC",
+    "sha256": "0770c13c2d8d6622864111cd64d53e1aa3bfb46b8d43644062b6b905758fba55"
+  },
+  "/archive/learn10/homework5.pdf": {
+    "bytes": 388681,
+    "id": "16iLcxgJqyqjjRaWR5ZO9q3-eg75NY3xr",
+    "sha256": "28bc7912bcd1ae6f1a66c4fbfc348626220d0d7a678ee62d5ae8120d924958f7"
+  },
+  "/archive/learn10/机械工程材料总结.pdf": {
+    "bytes": 1106854,
+    "id": "1fS1S-E5UKjlO1-L5L9G06YBSVoT3WwrZ",
+    "sha256": "191df1e5d0ef7eca26c8d759881e397c67fc13339bd9ff67ddc1510337d16f18"
+  },
+  "/archive/learn17/JSnote.pdf": {
+    "bytes": 213852,
+    "id": "1Z9dmYs1tdUc2wT5-4alVvYOl4ojUuvtm",
+    "sha256": "278dea03c0b17450004825f9d7e23379036301a3d4a0a9d4d7d4e4bbffafb91a"
+  },
+  "/archive/learn17/learn17fig1.png": {
+    "bytes": 25070,
+    "id": "1BYDTOWmuSYVdiaF6Dt6-9ZBgK8lFoRiu",
+    "sha256": "a00c4247afc27a631072678c1de9157fa26e0dc131c3a5f5e798ce7f74748164"
+  },
+  "/archive/learn17/learn17fig2.png": {
+    "bytes": 71615,
+    "id": "15HaSnxr5ICkwUjFTO5Vd-HclYyq2HwhY",
+    "sha256": "2390b91ddf57386d47f6341d8b3acea49fbdcd4323f2b88e71d9c98deb921175"
+  },
+  "/archive/learn17/learn17fig3.png": {
+    "bytes": 67224,
+    "id": "1yxRj4Z2Yx8t4Wwp7llcJ3LDPdAE0Za8Y",
+    "sha256": "94e59c31328b18fd0c395554fe97772cfa2a0509d6bfc454b130622b7c394491"
+  },
+  "/archive/learn17/learn17fig4.png": {
+    "bytes": 82275,
+    "id": "1sHlLg0CPGIJljAlDVGz4XAqDHmzu6o6y",
+    "sha256": "767cb75f7cd3337f2c8acad05842ca8c84b8c82d45fa4a8944b48f291a756f4c"
+  },
+  "/archive/learn2/MPU1.pdf": {
+    "bytes": 2578003,
+    "id": "1KzSOBwNjKWwu5ETjwU22-5jooRfXQ14W",
+    "sha256": "887909057d0713e0bf800b929b9e8472f11ee15c29e8c3844a52d931386e000d"
+  },
+  "/archive/learn2/MPU1_print.pdf": {
+    "bytes": 2582816,
+    "id": "1cjQ2kfpk7gYeyl1X9Oyj5VnaoZtI5mgL",
+    "sha256": "801c449508ec83905c3423121d5754d7c5923d611321a8d6f663e92cd4d9f70c"
+  },
+  "/archive/learn2/MPU2.pdf": {
+    "bytes": 341824,
+    "id": "1eNU4-fgcHdlEpwMhOodkOtvMcC9tcx6D",
+    "sha256": "59f9c4c5aa6100fc9dde15b8222c2beb63f4b96493406e413578a81253aeb3e1"
+  },
+  "/archive/learn20/高电压note.pdf": {
+    "bytes": 1117165,
+    "id": "1Cyp-T_HJyeI2In_jhBddDS-pNpkFNwxU",
+    "sha256": "3597921c156539f864b1c07d82ea4957ec92e3b3918ac1c62b15d919590a28aa"
+  },
+  "/archive/learn20/高电压print.pdf": {
+    "bytes": 1117328,
+    "id": "1wFOcURjSyifEQh5Ds45df_C58MCoauUZ",
+    "sha256": "ffff0a0334420dabe4da51f3d87738627080bcbff0f974b36987d047ee42773d"
+  },
+  "/archive/learn20/高电压试验报告.pdf": {
+    "bytes": 2258209,
+    "id": "1_S77F8vZsr6hRIO91FIc_tYN43HIPnkI",
+    "sha256": "38e96a7330982ca73ae3cb28b4c0fb7413d79ab46489bff6e6127d889f4510ba"
+  },
+  "/archive/learn21/office-design.pdf": {
+    "bytes": 2137051,
+    "id": "14k2ImVcUXEel06rAiVoi_Niyv0dk1jkh",
+    "sha256": "a943b3ceff77ba2c768208622327ff1f870eefa9d142b706a8ac55cfe8d06470"
+  },
+  "/archive/learn21/office-estimate.xlsx": {
+    "bytes": 34163,
+    "id": "1xoIvbLGhqO0diAHVZE9KygpW7AF4_dbD",
+    "sha256": "8915baac78b4cf47297b59abb02f2fe24ed5003cb71b51bf582e0853f9a78c42"
+  },
+  "/archive/learn21/office-plan.dwg": {
+    "bytes": 72241,
+    "id": "1xGp9Upjl7lY2b8B_iBe8SAUOH9IH_GJC",
+    "sha256": "f10f94c5085ce6e45f4c76b07e6f4e0ddc76a17de9791477822fff42e87c6035"
+  },
+  "/archive/learn23/电力系统规划note.pdf": {
+    "bytes": 1834384,
+    "id": "1LbP6aIFwiY4eQKR5GezYDRI3Xl6zBn3o",
+    "sha256": "522b20ab775e24b1bdf3042692d3af2dded8e463aa358c677a99301ff562e1fa"
+  },
+  "/archive/learn23/电力系统规划print.pdf": {
+    "bytes": 1770083,
+    "id": "1EWpW7DZ_P0FUOwjwC9HYbihofhlMe_vm",
+    "sha256": "dbd33d21be53a8a3e28a972aef8076c1d2d2a572943f95d417353964172b6ece"
+  },
+  "/archive/learn25/发电厂note.pdf": {
+    "bytes": 2751300,
+    "id": "1pxktPqWI-a799xoeJWtDrR5oEe4-FJCB",
+    "sha256": "f24b21f3dd04466ec05f5a6b289a4262c58578b2dc8a6a5e3bba3910d18609aa"
+  },
+  "/archive/learn25/发电厂print.pdf": {
+    "bytes": 2747595,
+    "id": "1ctvUBErgRM54v3DSwqOuc7XVbt_0_eWO",
+    "sha256": "b72226ece4e448470b328b3942154f3b4c97113730d0842560bc02bb9d2e00bd"
+  },
+  "/archive/learn25/发电厂题目.pdf": {
+    "bytes": 858234,
+    "id": "1JPotKSL8w4F0XYIIkE2rj4KQvAz1AUtn",
+    "sha256": "2e4e29d0cbdb61c7979b758c40972667972f9aa2075751fee23042f83ec7ece7"
+  },
+  "/archive/learn3/3phaseCSI.png": {
+    "bytes": 58850,
+    "id": "1CHs84GBZrJdow93AAue3YlI2IqAIVu39",
+    "sha256": "e6586a94cc750af2e34bd4c177a9ceaa4968a42157bc52e8b890145b805f4c4f"
+  },
+  "/archive/learn3/3phaseVSI.png": {
+    "bytes": 80272,
+    "id": "1Xxt8rYOiDonr1AegVqjGPQLtsTf5C8w8",
+    "sha256": "561ad0e4c154c7220d9b502273ee32f4a4958d7a74eafd6191a992a6ed83cd2c"
+  },
+  "/archive/learn3/3phase_full_wave.png": {
+    "bytes": 86346,
+    "id": "1A0Hepy3D0JjNGNdvsuWTgo7QU0-BDGHJ",
+    "sha256": "643f0fbc627d49f1a34f79ada149b82987c6799d5bba99ff6c271f5528bb5388"
+  },
+  "/archive/learn3/3phase_half_wave.png": {
+    "bytes": 102348,
+    "id": "1ZDxWHxo9P_awmU2WrpqZIQqfLZ7DKHKB",
+    "sha256": "6a1f12709c2f5b01e384df8689dc3ad28153fe5115e63a613cd1616dfe0e6521"
+  },
+  "/archive/learn3/boost.png": {
+    "bytes": 23439,
+    "id": "1wRkvxFTpY0b5bs_lpmSN-Eh8Gx5h__te",
+    "sha256": "296ec81f52e24c2b5f241266ceff07277730669c11b2e34485f87f9db0a9de7d"
+  },
+  "/archive/learn3/buck.png": {
+    "bytes": 23136,
+    "id": "1cTUCWIlfNYsoK2oTmz26EGJrtONMkon5",
+    "sha256": "dbe9f11c0cf6f3bf63a852a3aa3f17d22e6f577ddff4102d65d92ca96ce2ef31"
+  },
+  "/archive/learn3/buck_boost.png": {
+    "bytes": 24021,
+    "id": "14XpF3wHNbCLUVg0Uf2qylaWtKPQx5RLg",
+    "sha256": "07fed87df32920144441fc611c7ef14b0c1fce4ef4cf88beca08edf3b2ab5b37"
+  },
+  "/archive/learn3/cuk.png": {
+    "bytes": 27394,
+    "id": "1kQF50l7xouPFHqNQxpTgRu_CpcvtCBEE",
+    "sha256": "6b5a77e461f55ac6c05ee5bd7e19e74e4376c4f912af6ca165e062cca00a5f99"
+  },
+  "/archive/learn3/flyback.png": {
+    "bytes": 22461,
+    "id": "1McpnTDrbSOcwg-tQ5CwBiVGwuQkUdAFg",
+    "sha256": "aade1ecba45cbc418d9a054827cf5608e2dee0a49440887fbd1ca32f6a622cdb"
+  },
+  "/archive/learn3/forward.png": {
+    "bytes": 28753,
+    "id": "1g6UM4D6xxQbvnIXLSLbOqwWBVhWEgZjD",
+    "sha256": "a078301a0a35f84aadcba65d197cc907b7848939756426f894369cd5dc41824f"
+  },
+  "/archive/learn3/full_bridge.png": {
+    "bytes": 33671,
+    "id": "1sFwNq3cuaH6BluX6IDtcBrDTMY7XVyZ7",
+    "sha256": "26c9fef00e9cf10e2a0fbd6b6a33628ea87c7665a8c7252584feefcf5081e4da"
+  },
+  "/archive/learn3/half_bridge.png": {
+    "bytes": 36696,
+    "id": "12a70P8zZ3z2G-X0yuVQFr-ZvbKTH9aDU",
+    "sha256": "dfb5aa76fb53ce2e128f5aeadf2c59d89fc8ec403b9f9f945eea6cdad44c10a5"
+  },
+  "/archive/learn3/power-electronics-handbook.pdf": {
+    "bytes": 44768257,
+    "id": "1mr--GB7X0hKrDMDURIbNaR7QkKIiX2Qc",
+    "sha256": "a8dbacce7d0d23592f2dc3982aeea8538ecdea0a5ada6fe15570e14577d85a40"
+  },
+  "/archive/learn3/push_pull.png": {
+    "bytes": 29969,
+    "id": "13xdPuOtPPL9lyqqH0SWsv0iguiuFWytg",
+    "sha256": "1347d115cc51cf71586b52ac5fbe246d4c0a9aa9e7338c562312a4ccbeb64cd5"
+  },
+  "/archive/learn3/sepic.png": {
+    "bytes": 20875,
+    "id": "1XyUYpZ37jKv6w9O-lAbArupuwjP3MBQc",
+    "sha256": "0348da8bc6823b2011e7f18747bf25463123dac1229a47b580a196d0b02b3f20"
+  },
+  "/archive/learn3/single_phaseCSI.png": {
+    "bytes": 27429,
+    "id": "1kAJ8GeXZEW47wUb9aAoXRMaIVQzj0kRB",
+    "sha256": "3327f27fb8cb66e7ee0a686b4bf3cb77dd17a0fc10661926df3ea958cef47fc5"
+  },
+  "/archive/learn3/single_phase_VSI.png": {
+    "bytes": 45010,
+    "id": "1rEu8Pcl5mzEcAx2uL76LQKxjz5fvtKZR",
+    "sha256": "e0c26fbfcff36300f67ed071bc0094008946f1750016c29ba7f364792894d499"
+  },
+  "/archive/learn3/single_phase_acac.png": {
+    "bytes": 111499,
+    "id": "1NZhnTCGoLgsY05yDyKID5koGKef88jKp",
+    "sha256": "2db3d1edec0cccda3bfc5d96723c56da0c3c404c57ffe9decda537574c3b66b8"
+  },
+  "/archive/learn3/single_phase_bridge.png": {
+    "bytes": 26349,
+    "id": "13Qy1S5ICA5-0SiF3cneBmLnYp3BX0106",
+    "sha256": "6f176f54f8f3ed2392ffe6ec70c66ebd811799cf62b37d244df8d59d56dfb6af"
+  },
+  "/archive/learn3/single_phase_bridge_half_control.png": {
+    "bytes": 21964,
+    "id": "10LeM8Ee7uGb7e44ePRG9Ue8uV23JqlR6",
+    "sha256": "28a75e4773d484ba9c496b3a94b71689ce33416bfc1e6ba69a0b62e8bfbee2ff"
+  },
+  "/archive/learn3/single_phase_full_bridge_VSI.png": {
+    "bytes": 52881,
+    "id": "14bvsLTwOQEeDuFo1tbK0jMET-g5D_J3C",
+    "sha256": "54561d5ab475959b1ecee72a587b62ccac47462903e4c7eee4c05f44d7ad9f27"
+  },
+  "/archive/learn3/single_phase_full_wave.png": {
+    "bytes": 63133,
+    "id": "1x2KVqu50Qv1hG_HquzAdPwZRky2-6xwb",
+    "sha256": "e5cad3d5dc1f4f2c5385b985391aae91dab00d2eec6ff4fa3fc37c01da57678a"
+  },
+  "/archive/learn3/single_phase_half_wave.png": {
+    "bytes": 13641,
+    "id": "1GwAlzMuUmy0xPc03Mq7CIjwSA-mvrF0M",
+    "sha256": "00d65f0ec3306e5f2265a49bc1a080b9670722437c37c99d1f047815a7ac1e48"
+  },
+  "/archive/learn3/solar-figures.rar": {
+    "bytes": 153050,
+    "id": "1V3LqxcfXf_KRpdgyiMFgQc-H4jCqvbhi",
+    "sha256": "e9a699e98a547cd1439fdcef496f1130dc00bca58ab9ee807b64f01114579017"
+  },
+  "/archive/learn3/solar-grid.pdf": {
+    "bytes": 1936403,
+    "id": "1pARGnDqfX5uRCsAs7YZJqzarPtZ8C3kF",
+    "sha256": "dcfd1b9fa9615b0bc512298c6ae61f82824e917f7664bb64c64d444e55f75239"
+  },
+  "/archive/learn3/solar-simulation.rar": {
+    "bytes": 47154,
+    "id": "1i3FhsTSCpbiUepCzQCX7qa4vppfgg5Jl",
+    "sha256": "5afd86021ef57f266241a354c767796f5b0708f63ebf5f5b55ff7eaf93af5775"
+  },
+  "/archive/learn3/zeta.png": {
+    "bytes": 25912,
+    "id": "1YxTfgM205vqEU4d31m4DZDsedKgRxUeR",
+    "sha256": "84af1461e2b11cc108005b679e5c946852a8a28f9b10dac252fa795bd7aba83d"
+  },
+  "/archive/learn5/fluid-simulation.pdf": {
+    "bytes": 1698950,
+    "id": "1AFQqQCSJ3petBd3Vp0jCA2SiZaLszha8",
+    "sha256": "df59255a95a70829b4a8e2b608dd95c8afb5c2821af8de349a7ee3af7455b284"
+  },
+  "/archive/metabolism-1.rar": {
+    "bytes": 1339966,
+    "id": "1f8gsgvu6668NwN7qgmEAqPUPvLxYTsz3",
+    "sha256": "003a38bc08f230f9e8306af3620a97ecfd67c5d18f4c6d96fefa962040130c61"
+  },
+  "/archive/model1/competition1Fig1.jpg": {
+    "bytes": 294074,
+    "id": "1rDZGKcOtz-9lwL8YcwX5K0BG219Xapno",
+    "sha256": "c779d072e6f68b01ff26f83c5df462edb9ab57e12eb80e09477cedca2a753ef1"
+  },
+  "/archive/model1/competition1fig2.png": {
+    "bytes": 134625,
+    "id": "1R9zKNzvjzxgF29baQQvidSpDGAqiQktu",
+    "sha256": "768524d12be496f97a22bf676203783813c09a910385e8f8024d234c39529427"
+  },
+  "/archive/model1/competition1fig3.png": {
+    "bytes": 418532,
+    "id": "1bRdXvyC83lrenXFeweciJcrgJvnw3FWz",
+    "sha256": "4115606d0d0cc3ad9c8cf10b19fbe10e965f73d04dbb7a02d8a120f15b1131f4"
+  },
+  "/archive/model1/competition1fig4.png": {
+    "bytes": 130050,
+    "id": "1wFfwCSbKCBIAy_KkRYek5i3VMlCqu-6b",
+    "sha256": "104edf735dafe6c2b4be6ff15a0b7e0e2d2f9499747e0882368082e92b744fb8"
+  },
+  "/archive/model1/competition1fig5.png": {
+    "bytes": 39006,
+    "id": "1v97zQspnwtaB56JapZUi6z_6X0zNgGSM",
+    "sha256": "e34679d39495121bfbf49c758e10df33c3b6352383ec19478162fdcd05b31f9c"
+  },
+  "/archive/model1/competition1print.pdf": {
+    "bytes": 731427,
+    "id": "1oQDAkQK4Fqdf-CCeS1SH6vUUj5nP0MXe",
+    "sha256": "88653bd118c5148d322ae62e7f1676fce17699ec809cfda75c881c1daa9d75a7"
+  },
+  "/archive/model2/2022comap.pdf": {
+    "bytes": 448033,
+    "id": "1MP4_Cp-eRkafU_PUJj5A_6HPTJqeikVH",
+    "sha256": "44f607d740a648c46a1bf2d24983150f953cb54f6b923fe4710e25fb2f9f1677"
+  },
+  "/archive/model2/COMAP2022F.rar": {
+    "bytes": 5054498,
+    "id": "1TBcrh5Xk1LgN-ozQ70QNtfUZBDw2hwey",
+    "sha256": "45d056674b9cee6e1d88ee337942233ef9c0456a84ca3e039fa761e41c021fee"
+  },
+  "/archive/model2/graph1.png": {
+    "bytes": 187857,
+    "id": "1Mgf22eQn1xfnsdwuxwIT3OFs-g__IRQk",
+    "sha256": "97cd84f43fd226cb6ad7f825f948561613b55033d3b318daa4cbb342a0883a74"
+  },
+  "/archive/model2/graph2.png": {
+    "bytes": 89979,
+    "id": "1Cmlr4ru1mNiWununtJL7Lk5KyRMuUHHh",
+    "sha256": "873f8c4d51c96a26851650cb5bce9f410b9c00167591a523a815b883cc31ed22"
+  },
+  "/archive/model2/graph3.png": {
+    "bytes": 192402,
+    "id": "1DlWn18uGRykxL-hQVPTNFGO3oBrI34g1",
+    "sha256": "4647cda7b7de24e8e03899605a455266ae415baf0ef462d2ca3efe783bccaf4b"
+  },
+  "/archive/model2/graph4.png": {
+    "bytes": 42136,
+    "id": "1rMwQ7DnBMNmtUHCJQ1A9UgkRKft70zxN",
+    "sha256": "3236d962d36de4701d86f98c7ee1b543bd59ac1a06a0054909aeecb59c03ca2e"
+  },
+  "/archive/model2/graph5.png": {
+    "bytes": 74893,
+    "id": "1WfuxDtrYjIxEcbKl8gpNFswjdXGUdkvo",
+    "sha256": "5e36bb16ee35dda7aed154d8379a139c5c4491bfb4816ec6c79490f6363e2c29"
+  },
+  "/archive/model2/graph6-1.png": {
+    "bytes": 50128,
+    "id": "16ZxFVMjpCwwL8WsjipATAbavB8Ej5RXC",
+    "sha256": "db6b4d0e54b3f54bbbc3d0de332053f226a15ba54821ff2bc47147d2d85b300a"
+  },
+  "/archive/model2/graph6-2.png": {
+    "bytes": 45750,
+    "id": "1BBpv94a59VyElpeed27qoYuZyY323gkW",
+    "sha256": "413254f0108ad899d708419218afb8a836dbf1429f688256154249ffeca1bc71"
+  },
+  "/archive/model3/CUMCM2022C.pdf": {
+    "bytes": 1726623,
+    "id": "1mWNOqx2ZcxCZnxrRlHM4dETuKF9Y5aJg",
+    "sha256": "c4f39ebfc9264b7aa4d349862cc3fafbf6a35d265ed9f1d465ddf37a0f2b0170"
+  },
+  "/archive/model4/Appendix-A.pdf": {
+    "bytes": 88705,
+    "id": "192QJ4hbk4SnuhOMRLAVzOlFSv7ymoIrb",
+    "sha256": "e9d39550d673075eb606f8682175f818184b352c7ef6fb7258b0625e618f2203"
+  },
+  "/archive/model4/Appendix-C.pdf": {
+    "bytes": 74285,
+    "id": "1cclxSJOOO2UmZkRGxabDACB71jrCqbLV",
+    "sha256": "481e931121a571748de567bcedd1426af24086ef877ee27de1e9dcd54cb00034"
+  },
+  "/archive/model4/Figure1.png": {
+    "bytes": 36888,
+    "id": "1lcT4JJmNBDf_0r4YhtHu7u1nvU_HteCf",
+    "sha256": "684591c7ee307d3691c1abe110a08b5f9595899032b23ccce1ca942d9309d9ba"
+  },
+  "/archive/model4/Figure2.png": {
+    "bytes": 158754,
+    "id": "1ZnfelZe6LJJbOKUa4p16SXrGYSNvx9_g",
+    "sha256": "9497eadd2ed07ca1de4db286da6eeda7929265800a397b76cba094d512c44505"
+  },
+  "/archive/model4/Figure3.png": {
+    "bytes": 87202,
+    "id": "1VeglT3UV7pZvdH9V2NqramqLx1WQIHpq",
+    "sha256": "e527cc873b2556a3cb2efccd82806b62243015a652248ed35422a2706dd5d8ea"
+  },
+  "/archive/model4/Figure4.png": {
+    "bytes": 83275,
+    "id": "1grknercB0mvDSNWFFvP4q-FtMViJ7d5u",
+    "sha256": "9dbb0b207d4823e10a054615d9e79923a082321e549bb9461efe2b2f611b8a4a"
+  },
+  "/archive/model4/Figure5.png": {
+    "bytes": 373125,
+    "id": "1D7xVNUEbd_HwM1vyBDgqwAu4RoeyX9ed",
+    "sha256": "d6bca75205659f04a0f490dda782f673722ad20ff68f55051079475eb09e1b14"
+  },
+  "/archive/model4/epi_essay.pdf": {
+    "bytes": 1059960,
+    "id": "1bblM7VcNJf51Ua0Tcv2uDGiz-PkUtb0u",
+    "sha256": "7932725737b1f35846498110246c8b8bbafc9b707d24ad568ea24af72f47061a"
+  },
+  "/archive/model5/Figure-1.png": {
+    "bytes": 120145,
+    "id": "1KJ41xpcF5ldPhgWP4MUwSkF-iDmXeBw1",
+    "sha256": "3dd707bb1542a5bae137e276933afa0f7820a36377b22a3020ab9bc093961bfa"
+  },
+  "/archive/model5/Figure-2.jpg": {
+    "bytes": 637624,
+    "id": "1yJI0dwIoOCGAePcQaba6BJ3RqtEkwgKA",
+    "sha256": "9f8b07ae01877f4e59acaf70db7dbad524eba3c6ad58230a57dea4a966b254eb"
+  },
+  "/archive/model5/Figure-3.png": {
+    "bytes": 359964,
+    "id": "13a7cw-NARMObnZMQdD7ohdO7xZqKkXEF",
+    "sha256": "d158e17ccab9414911b6d7584c62fa0bcdb2297f9cfc001f22b42660b17316a8"
+  },
+  "/archive/model5/Figure-4.png": {
+    "bytes": 83200,
+    "id": "1RUmDl2VQlilTKNbpX-pCRynsnaSG4NHl",
+    "sha256": "0a5256564224b764e9a0848741c24ac209abf80b0742ec49377988fc030f1c57"
+  },
+  "/archive/model5/Figure-5.png": {
+    "bytes": 55976,
+    "id": "1TTNr1opU4hkkZvaNQtqAD9YQuZjVruYz",
+    "sha256": "866fe4e55c6ad9bdc1bb8f60f638b90ffdeb4fa904226db51175c44da67b5c09"
+  },
+  "/archive/model5/Figure-6.png": {
+    "bytes": 65782,
+    "id": "1f93ie8LM83KzWugXM0O_MSOYu3yfFMFo",
+    "sha256": "2e6102b8e36fa57a0b5dbf4743de21ce41c8ecb008f0287441998aa8d756c9d9"
+  },
+  "/archive/model5/Figure-7.png": {
+    "bytes": 78590,
+    "id": "1dO6uk2QeMctZM6dTKdH9CBscMUs7C_yT",
+    "sha256": "f7a4dcc113abf383a46b2071eedcd540b2fad49248e3a2b4a1c4abd56e2143c4"
+  },
+  "/archive/model5/Figure-8.png": {
+    "bytes": 401977,
+    "id": "1bkCy51dXDOFGt2UqV6rlVBcOzDYnrj3W",
+    "sha256": "66c4110a17a4e8cc0db9362e61c229dade925de9095355f29284989526b6308c"
+  },
+  "/archive/model5/Figure-9.png": {
+    "bytes": 382153,
+    "id": "1usP0CxHVg5uJwIKyVeULhV1SxzdYHv2B",
+    "sha256": "e9af154acb52dcc7c7b25dcbb516d97a2f7e788b562814f09a9d54148e2cc5f3"
+  },
+  "/archive/model5/iGEM2022survival.pdf": {
+    "bytes": 1877069,
+    "id": "1ylw6hV4XKtvLiv7eUbSli1XnYdAhbFxx",
+    "sha256": "9c92a762b81ad9c6596ea83e514c27653a0a46f7dd6359a71367a2710acca1ea"
+  },
+  "/archive/model6/Figure1.jpg": {
+    "bytes": 111253,
+    "id": "1IHZJjT0ZsQ7NHbliPCOKY0JkS8TrVqXe",
+    "sha256": "3602b04d159e6511518110b1103f8fbf92d814f2f312a5a0b2761c47049e8f7d"
+  },
+  "/archive/model6/Figure2.png": {
+    "bytes": 18639,
+    "id": "1jiSYOe4-s1yHnV8NZ7dsIk6_2CRHbmqE",
+    "sha256": "226f47258d74d77dd112772cbaa431da512af3aafdeb7674b9bc78f22ecf98a6"
+  },
+  "/archive/model6/iGEM2022device.pdf": {
+    "bytes": 816981,
+    "id": "1EC5y7WOnBE7KC0u820-KvHls5PWRMQs6",
+    "sha256": "789256fe4d3d0e907a1d69e61824fc4f6f896267d9657859c2d56df6f1755c88"
+  },
+  "/archive/model7/2.1-figure.jpg": {
+    "bytes": 93233,
+    "id": "1A5z-5rUX7190-WXwcFxJKNEdwL5mPW1Z",
+    "sha256": "a18fce461293c60684cfc390095f882454a4a1fa2e2507bc0b8df2d4229f5563"
+  },
+  "/archive/model7/2.6-figure.jpg": {
+    "bytes": 126456,
+    "id": "1pOTYPfv-etEjX1aBsM-IcUnLI8wjhJ_w",
+    "sha256": "479b5703991de2784ed97626882546fce2d1bfdf1a4f56c86323d56006c5e69b"
+  },
+  "/archive/model7/Figure-2.jpg": {
+    "bytes": 55759,
+    "id": "15DC_b1Oei5wm_iZqI3oF4DCQ_X55V792",
+    "sha256": "c476894e788a8b5098405ecfdf30e89307300e009acd0c1394b5d94addbf4747"
+  },
+  "/archive/model7/Figure-3.jpg": {
+    "bytes": 93267,
+    "id": "17yNd_MCDzU0dMBfjkQF9ppkfCynLDJ22",
+    "sha256": "156d96c4e4fe27556759ac08fba9c9aaa5f11369251ba8b772075f4b89f22be5"
+  },
+  "/archive/model7/Figure-4.jpg": {
+    "bytes": 64990,
+    "id": "1iwqUt1C1RMXyP2c52evE0oyV13gvM77M",
+    "sha256": "c17063b3fde969c535821870d1f1703272e06ca3164a50ac6c461fcb06d00fce"
+  },
+  "/archive/model7/Figure-5.jpg": {
+    "bytes": 610344,
+    "id": "1DIv-Rcd3wSytaSWuzGDP73w4STdhsTJo",
+    "sha256": "9817f464efacd4eecd664a12702f86ddfaee3df64c91cb5ae7a09b5211c05ddc"
+  },
+  "/archive/model7/lactate.pdf": {
+    "bytes": 884962,
+    "id": "1iNlzB-Pr7rHap4LPpS-GCTqyPNl6NM3G",
+    "sha256": "626bd705aeb9ec53260800826786fb339b9206b4d853497d797201bcfa6a6b99"
+  },
+  "/archive/model8/2023comap.pdf": {
+    "bytes": 517082,
+    "id": "1Ihur3bzingnQPBZ4nm3nwCzxmEI3dCl_",
+    "sha256": "f41a7aef2219f59eb0cd5a6e267d47cbbe9ec8158ee45fa8a10382abad4001f1"
+  },
+  "/archive/model8/comap2023revised.pdf": {
+    "bytes": 4155016,
+    "id": "1EAlKipfbJsD7b0pX9pF0APVjqYSw9MxG",
+    "sha256": "68ebadfe088303a5a52be496fe41ea139841f8264bfe21f23ca9e66c40f33615"
+  },
+  "/archive/model8/figure1.png": {
+    "bytes": 149588,
+    "id": "1Yc4bCjyPF6C5VY6kVxug_WeBn1kldySg",
+    "sha256": "d1d44010b1b071a81a71c54b5005373ae1276adc698d98f98bb21e655065a413"
+  },
+  "/archive/model8/figure10.png": {
+    "bytes": 92933,
+    "id": "1StVXiTjO9r_YJRpqVvynR9nadH7S8b7K",
+    "sha256": "a14537647243c8f1d7f9072f6019fbf4d8b442d88475e5a010b8c2c5cbe49d66"
+  },
+  "/archive/model8/figure2.png": {
+    "bytes": 419535,
+    "id": "1NDo4r9RdV3_DI7LNNuygqA2_I7JIXg-S",
+    "sha256": "629a18cfac162574ccd2806cffd60e99a02605890c4f43b85f0ff2e9af9574c7"
+  },
+  "/archive/model8/figure3.png": {
+    "bytes": 1008974,
+    "id": "1_GlQaLhh8koXnSQkOX08dd1EyBizghc1",
+    "sha256": "4e3f4c423b245808a196b87f907a909fd872bd1734f0101ca1a740a655838243"
+  },
+  "/archive/model8/figure4.png": {
+    "bytes": 297582,
+    "id": "1VYEqZaKMCpuyj_rYfGQCSccdEa_ngTmq",
+    "sha256": "d09cce76d5aec6620c3d5047b2128c44bd892974d33395040e9ef7d460f779af"
+  },
+  "/archive/model8/figure5.png": {
+    "bytes": 1545416,
+    "id": "1Wk5mRd7VUHsGKIlHYjdE7-SoBh3jDJFk",
+    "sha256": "213c13dacbfeb2234af71147da0883f5a5433e1c69bdec9e93b296a2786eeb1d"
+  },
+  "/archive/model8/figure6.png": {
+    "bytes": 188014,
+    "id": "1Fnxft-YOZGpl6l7XgGFC2ZDHjrssrhxc",
+    "sha256": "37f8f877f35a914445ede98b55868b78447960eaefd2c35051a4f6db689fe532"
+  },
+  "/archive/model8/figure7_1.png": {
+    "bytes": 448083,
+    "id": "1k7paBoD-lNKvyvVr3Ejo7tkDzr-pUdds",
+    "sha256": "3a8deab1e484cbc39c697d954254aa69b2ec0c5baa31afc4c665ecc5b14403c3"
+  },
+  "/archive/model8/figure7_2.png": {
+    "bytes": 40912,
+    "id": "1f4Nun60qDGbJV4bNSBIN0315la0Mk4E7",
+    "sha256": "751aac5f0250654cd9f71757bb5e4a828ce584094ecee4cab2617d647834c29a"
+  },
+  "/archive/model8/figure8.png": {
+    "bytes": 207574,
+    "id": "1XxchGE3WcgcwhqJcdoBODgzh_egi1_3b",
+    "sha256": "a7c2f77d203cfc73a323f94a487e37a51135579a50100d66c983475f2ae23c8c"
+  },
+  "/archive/model8/figure9.png": {
+    "bytes": 1950817,
+    "id": "1IEecGi1yNn_J6RFmXKraqmm5Lb2Nx8xL",
+    "sha256": "4c11c780577462c061d6c8b3ef891b837ad1c9a066e0ed89370b541449329e89"
+  },
+  "/archive/model8/sailboat-code.zip": {
+    "bytes": 14229571,
+    "id": "1Jba0EI8zOyovxtFnmxjOzxfjgeerigsO",
+    "sha256": "66c5986092a8bd0a5bbbd12eb9a41665427315409793df8a0902e61a6954afa3"
+  },
+  "/archive/modern-control-1.rar": {
+    "bytes": 1209952,
+    "id": "1GoK-yIbNiItoDG3XaqC9aScrRkS98Pv0",
+    "sha256": "3f7816d76dd8cd4a70547f666c1fc218b173d7fb45d3a01b926061585977851d"
+  },
+  "/archive/photoacoustics-1.rar": {
+    "bytes": 138166,
+    "id": "1_vO_LcWESPH12xsWNcGBLRHuYlobD2t0",
+    "sha256": "321756fde7e923838029141c2549e32cf5259e2c94785316f7ab53f96712a628"
+  },
+  "/archive/sailboats-1.rar": {
+    "bytes": 11545472,
+    "id": "1dz6pI_qfYAM7KqGnXSBRVVbE405ASXZV",
+    "sha256": "8faa60638cec53f1c4ec791ea392cff44c98bbe6f8159cffd9469a7ac816c180"
+  },
+  "/archive/stratification-1.rar": {
+    "bytes": 1695543,
+    "id": "18i2uU8VOfJDXy2RMl6r-IebnU0dpHhU8",
+    "sha256": "54d8a43eff68dc1cc904b7b69dbb8eeb1b0667f007ad9c4af3e10fffee19f0eb"
+  },
+  "/images/portrait.png": {
+    "bytes": 1950866,
+    "id": "16l8hgOXVXUuc3KURx6MysQfBU_33ME_1",
+    "sha256": "d5d7f819cd202df92379bcb3a787c8940c7dcc57768408bfef98ba25fbc3403c"
+  },
+  "/papers/adaptive-exposure/figure.png": {
+    "bytes": 1384410,
+    "id": "1M1LT8Njg5TwCnOM32fOwLuB4bC87AvNC",
+    "sha256": "8a48bcc716b5eb554063714e8e494310fa214e9a1b28f875fa891235b1028545"
+  },
+  "/papers/adaptive-exposure/manuscript.pdf": {
+    "bytes": 6028159,
+    "id": "11ePPsqsdRIrUnX8nFAcWlh9Xni2ZKPB7",
+    "sha256": "5be16568bf36a09c58543930f09a57ee0657da4b4782c7e7d0f92ac78b1d2e7a"
+  },
+  "/papers/adaptive-exposure/si.pdf": {
+    "bytes": 7135399,
+    "id": "1cH-mGL-fI3bZBwLQYmzQwAWigM6494Jx",
+    "sha256": "d6445e8ae7d59264126d0414fcef7bc9b1fe98c7a1fcadc1920270f2658b583b"
+  },
+  "/papers/charging-access/figure.png": {
+    "bytes": 321317,
+    "id": "1dmue8enlcPhYwGxeZ1lGt9Fe-jFhUnbw",
+    "sha256": "28382e07d01e59b5e8505514acfd6842c80515b2a12a3a5816813886b80063d1"
+  },
+  "/papers/charging-access/manuscript.pdf": {
+    "bytes": 2598013,
+    "id": "1xnx7tRZoCmNsemdBCGN8FDf1mdXqw_Z0",
+    "sha256": "f839b5e9cfd3634c156adb82803df3adb1bd89377ca0af97267350623ddf08a6"
+  },
+  "/papers/charging-access/si.pdf": {
+    "bytes": 10135710,
+    "id": "1JqWER0RTWSvhXvsE1e3xYUhE2RGgxDUd",
+    "sha256": "18a73803fba3f04886d6c57c9ffff63004eb90553f10f1ba0bae3e7253904958"
+  },
+  "/papers/dynamic-vision/figure.png": {
+    "bytes": 789201,
+    "id": "1GffTdti8_d2fUOs3F53VGPTANEZrZy4d",
+    "sha256": "c8965c05f7194a55c26bee94901f9f5a75ec86e4ecc5aba0f9eca0b9eeca59cc"
+  },
+  "/papers/dynamic-vision/manuscript.pdf": {
+    "bytes": 2828110,
+    "id": "1C_xZyGHPLPmxJBEG9Nn-gWu0QEZOtQo3",
+    "sha256": "0957b05a0611b37ccc8a657e941a828746d24e91cfaa2fae2740c15304e6bdef"
+  },
+  "/papers/dynamic-vision/si.pdf": {
+    "bytes": 12270662,
+    "id": "10rZjxLMC1fNpBdvVlcal5uXlO3NVxrUz",
+    "sha256": "313f75369aa849a7dcf9a1227026fa9f1fc08f587eb82f610a62a4177908c4cf"
+  },
+  "/papers/electric-meteorology/figure.png": {
+    "bytes": 268012,
+    "id": "1x0Rk8hbFSURXyWYnN_xRmgZ1DVU7g_AC",
+    "sha256": "28d28eee202e0027f64906fa110b3be43d80350591f8b6950d83cdf8a085fb18"
+  },
+  "/papers/electric-meteorology/manuscript.pdf": {
+    "bytes": 1603839,
+    "id": "1OKbSs63cf5E-qYwfEtDsoxG31tC6RNw3",
+    "sha256": "d9f3e53af0460a6faa4528f25ce23396c1e8ffb3a1c70d6e5f7b777381604a52"
+  },
+  "/papers/electric-meteorology/si.pdf": {
+    "bytes": 2823636,
+    "id": "1QpLsJ1ALwF3TBiRxpis1lspVFsblcPk9",
+    "sha256": "37e1ca63d4f2b49faf4053c52f21ab89c2147e7a39d3f546e8f91e1363fab560"
+  },
+  "/papers/highway-traffic/figure.png": {
+    "bytes": 463159,
+    "id": "1zZrD3SykiylcH14EaZq_C_HNS4oomj5T",
+    "sha256": "80f575f89870fdbacf609780ec65e0950e01e75eb77129f5afdba52183f2db94"
+  },
+  "/papers/highway-traffic/manuscript.pdf": {
+    "bytes": 3422908,
+    "id": "1i7D_dg1AteKkwF0QxBSR7bbKl_x5qzVO",
+    "sha256": "1e6a9c77d8df40fa3d092207f9dca42ad6f7c8d9d7ebf15083cf94c0cc72ca3a"
+  },
+  "/papers/highway-traffic/si.pdf": {
+    "bytes": 100453,
+    "id": "12ZSqdz9JliClZYilPJ32eYdJrJ4Q5lml",
+    "sha256": "45c08ba7943a9a77d8efda1bcb9974d9f927c57f31c15e6f8805d2b2cb5d9c7f"
+  },
+  "/papers/long-term-storage/figure.png": {
+    "bytes": 233463,
+    "id": "1BuUu7Iz4og-3gZf4c6HWlbkka6uw9o6b",
+    "sha256": "f6bb05f380fbc50c94e5984605316457adf9ab33994153d5bf2422031d959079"
+  },
+  "/papers/long-term-storage/manuscript.pdf": {
+    "bytes": 410566,
+    "id": "1eMq8-PQfWVd6RNsOtgVtzrKEOHB9_ZHC",
+    "sha256": "2011601c42f695cbb4a1a1eace4025d54b21eda1086bff622f0dd3077d8de467"
+  },
+  "/papers/residential-load/figure.png": {
+    "bytes": 582295,
+    "id": "1a577UPLjw8s0o61LtJvWZIa8yMd4EJ9q",
+    "sha256": "8f989db68afca6cffdecd828d4e5eddfae14177ba4de6adb3b43fbbc16b575e2"
+  },
+  "/papers/residential-load/manuscript.pdf": {
+    "bytes": 6798707,
+    "id": "1h380p-vZBc55D5TnR5f5h4dOvvKjFkv6",
+    "sha256": "e715b124ae07f1b15c795d2ea450bd092cd6e8714e2b3d0dc8f947e0b253e4a1"
+  },
+  "/papers/residential-load/si.pdf": {
+    "bytes": 274383,
+    "id": "1vORPqzwzvVJ6PhUOuSv1R-QGUBISpxut",
+    "sha256": "c83b197bddcf70f6e5074294340a3c65cf329acc7fd7c685a28d19b79af543a5"
+  },
+  "/papers/softness-sensing/figure.png": {
+    "bytes": 138366,
+    "id": "1wk2n-9Mc2kqkxCbRk54wv4LEooe7Y8XA",
+    "sha256": "72362d7f6d7039e809b40bf3370bb2ddf3accbf3c47222c190ef4f23ed806e97"
+  },
+  "/papers/softness-sensing/manuscript.pdf": {
+    "bytes": 2628692,
+    "id": "15OB1bHF3tXpva-67RwuUQJHps0nc78-I",
+    "sha256": "e36544c8a0a27f2949166648bf47b21e7c82731dcbcab5ff6ad1df183e5d3d19"
+  },
+  "/papers/softness-sensing/si.pdf": {
+    "bytes": 4217277,
+    "id": "1rg6QCR6n-KZdUrn-vLiy0bMYx8gS96dj",
+    "sha256": "9e70a75a155b268513345937eab3f987db41bfd055cebdab9f4ac201f16ba0f1"
+  },
+  "/papers/terahertz-chip/figure.jpg": {
+    "bytes": 454015,
+    "id": "1Ef8-IHe5X28nh31jjYhuLCBufYYtMpSw",
+    "sha256": "7b7ad4b5bf7e09ed61b56b86460fc582e013d10a851fa165b0827b0665092d56"
+  },
+  "/papers/terahertz-chip/manuscript.pdf": {
+    "bytes": 7625341,
+    "id": "17kRrxu3E4dTAAtAcBW3RFpKgZL8GirTd",
+    "sha256": "049972304270ffc78e46a098592ad36c4ab3aaf3034a261a7bcdb4d5533c7dcb"
+  },
+  "/papers/terahertz-chip/si.pdf": {
+    "bytes": 11076975,
+    "id": "1vwSp2UMnM6f1Vhurp3nCoWhRGD8i0OFN",
+    "sha256": "613e0cc640e558483cfd98e8dbd43f446bccb1bdc04d0daeafe92e59b3b805ec"
+  },
+  "/papers/uvc-memission/figure.png": {
+    "bytes": 366453,
+    "id": "1QPuF92snQ8ad6u8H0CaPMEWaKsbLBgfk",
+    "sha256": "fd25bfed315936b1741350d835f6170996f83e283c851c177e46120b6f9be803"
+  },
+  "/papers/uvc-memission/manuscript.pdf": {
+    "bytes": 8119440,
+    "id": "1_FsoBlQpS4FMGTWhK8bn3hRMHWOz9cQm",
+    "sha256": "e0ea953f7963320fb28320aaea55afca46619e50a66b1c9d46a561eef6ad4694"
+  },
+  "/papers/uvc-memission/si.pdf": {
+    "bytes": 14255252,
+    "id": "129CLGHjYaF6-4KXxxwLUHmuOuoJ1a7O1",
+    "sha256": "093b0e3dafbff64415d7948550d32cc778b9336bc238ebbf6922ed1d184868dc"
+  },
+  "/papers/wearable-bioelectronics/figure.png": {
+    "bytes": 458655,
+    "id": "14MvKyF1qLCYiRd1CYz8y6EoKVu_iFnXl",
+    "sha256": "e0aadfaddc3719a0631ccdb7309033532cd373d66969758f23550a1ec4cfe1d0"
+  },
+  "/papers/wearable-bioelectronics/manuscript.pdf": {
+    "bytes": 10333079,
+    "id": "1p6U6WxmkNXHghRDUy8mVvGwR50nvGawb",
+    "sha256": "44aa2c8de2e595ca5e7bca9420d1928384f7e004a82cadde9d23ae43798d634a"
+  },
+  "/papers/wearable-bioelectronics/si.pdf": {
+    "bytes": 256898,
+    "id": "1xgM6dHpr77eB4k9CNyO2MlpBj4N9Uquq",
+    "sha256": "06c950124d8b8432f85830098960a3c8529199c193b5d5b849f8003efb77c5bc"
+  }
+}

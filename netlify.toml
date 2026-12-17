@@ -1,0 +1,12 @@
+[build]
+  command = "python3 scripts/cv.py && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  PYTHON_VERSION = "3.12"
+
+[[redirects]]
+  from = "/old"
+  to = "/old-yuruotao.github.io/"
+  status = 301

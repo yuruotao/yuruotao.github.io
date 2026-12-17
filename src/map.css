@@ -1,0 +1,16 @@
+.map-box { position: relative; background: var(--surface); padding: 20px 24px; border-radius: 4px }
+.map-heading,.map-controls { display: flex; align-items: center; gap: 10px }
+.map-heading { font-size: 1rem; font-weight: 650; justify-content: space-between }
+.demo-tag,.map-caption { color: var(--muted); font-size: .78rem; font-weight: 450 }
+.world-map { width: 100%; display: block; margin: 15px 0; touch-action: pan-y }
+.world-map.zoomed { cursor: grab; touch-action: none }
+.country { fill: var(--land); stroke: var(--surface); stroke-width: .6 }
+.marker-halo,.marker-core { fill: var(--accent) }
+.marker-halo { opacity: .22 }
+.map-marker { cursor: pointer }
+.map-marker:hover .marker-halo { opacity: .5 }
+.map-controls { position: absolute; bottom: 14px; right: 18px; gap: 4px }
+.map-controls button { width: 30px; height: 30px; border: 1px solid var(--line); background: var(--bg) }
+.map-caption { padding-right: 65px }
+.visitor-totals { display: flex; gap: 12%; padding-top: 14px; margin-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem }
+.visitor-totals strong { display: block; font: 550 1.9rem/1.2 var(--display); color: var(--accent) }

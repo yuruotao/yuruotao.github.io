@@ -1,0 +1,61 @@
+name: Build and publish site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/configure-pages@v6
+        id: pages
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Cache verified Drive assets
+        uses: actions/cache@v5
+        with:
+          path: |
+            public/archive
+            public/papers
+            public/images/portrait.png
+          key: drive-${{ hashFiles('content/drive-assets.json') }}
+      - run: python scripts/cv.py
+      - name: Read visitor totals when analytics is configured
+        env:
+          GA_PROPERTY_ID: ${{ vars.GA_PROPERTY_ID }}
+          GA_READER_JSON: ${{ secrets.GA_READER_JSON }}
+        run: |
+          if [ -n "$GA_PROPERTY_ID" ] && [ -n "$GA_READER_JSON" ]; then
+            python -m pip install google-auth requests pycountry
+            python scripts/visitors.py
+          fi
+      - run: npm ci
+      - run: npm run build
+        env:
+          VITE_GA_ID: ${{ vars.VITE_GA_ID }}
+          SITE_BASE: ${{ steps.pages.outputs.base_path }}/
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v5
+        id: deployment
