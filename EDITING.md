@@ -10,10 +10,12 @@ The website reads files under `content/`. Edit them locally or directly in GitHu
 | Homepage research summaries | `content/research/<slug>.md` |
 | Project introduction and homepage selection size | `content/projects.md` |
 | Each project's card and page | `content/projects/<slug>.md` |
+| Data source categories and introduction | `content/projects/data.md` |
+| Individual data sources | `content/projects/data/<slug>.md` |
 | Publication introduction and homepage selection size | `content/publications.md` |
 | Each paper's citation, summary and page | `content/publications/<slug>.md` |
 | Education, awards, scores and PDF URL | `content/cv.md` |
-| Public email address and affiliation | `content/contact.md` |
+| Public email addresses (`emails` list) and affiliation | `content/contact.md` |
 
 ## Current research
 
@@ -53,7 +55,18 @@ The fields between the first two lines of three dashes use YAML. Quote titles co
 - The first paragraph supplies the preview. Set `summary` for a custom preview. Use `zh.summary` for a translated custom preview.
 - Add `image` for a project cover and `url` for an external page. Use a direct image URL or a path under public such as `/images/portrait.png`. A Drive share page works as a link, but an image must return the actual image.
 - List the filenames of related publications without the .md extension in `related`.
-- Every entry appears in the full listing. Newer years sort first, then smaller `order` values. Set `featured: true` to prioritize an entry on the homepage, or `featured: false` to keep it off the homepage. The index file's `limit` sets the maximum. All files in the two collection folders are public when deployed.
+- Every entry appears in the full listing. Newer years sort first, then smaller `order` values. Set `featured: true` to prioritize an entry on the homepage, or `featured: false` to keep it off the homepage. The index file's `limit` sets the maximum. All files in project folders are public when deployed.
+
+## Update the data catalogue
+
+To add a source, copy [an existing entry](content/projects/data/gpw.md) into `content/projects/data/` under a new filename ending in `.md`. Use one file per source, even if it offers several downloads. Edit the following fields.
+
+- Set `title` and `zh.title`. Use the English category name from [data.md](content/projects/data.md). Add a new category there with its Chinese translation if needed.
+- Give each provider link a `label`, an optional Chinese label in `zh`, and a public `url`. Repeat the list item for additional links.
+- Write the English description on one line below the front matter and the Chinese description below `<!-- zh -->`. Keep the descriptions in plain text. A missing Chinese translation falls back to English.
+- Choose an `order` number. Lower numbers appear first within each category. Categories appear in the order of their first entry.
+
+Commit the file to update the list, search, filters and source count automatically. The links open the providers directly. The Pages document and the datasets themselves stay outside the repository.
 
 ## Learning roadmap and mathematical modeling
 

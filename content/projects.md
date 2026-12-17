@@ -1,14 +1,14 @@
 ---
 title: Projects
 heading: Selected projects
-limit: 6
+limit: 3
 zh:
   title: 项目
   heading: 精选项目
 ---
 
-Course notes, mathematical modeling competitions and research projects.
+Course notes, mathematical modeling reports, data sources and the archive of my previous website.
 
 <!-- zh -->
 
-课程笔记、数学建模竞赛与研究项目。
+课程笔记、数学建模竞赛报告、常用数据源和旧版个人网站存档。

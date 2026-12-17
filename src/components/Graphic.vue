@@ -44,7 +44,7 @@ const y = (n, size) => 80 + (n - (size + 1)/2) * 26
       <path d="M83 21V45M76 38L83 45L90 38M160 80H176L184 60L195 108L207 38L219 97L228 80H256" stroke-width="2.6"/>
       <path d="M160 56H256M160 104H256" stroke-dasharray="2 5" opacity=".4"/>
     </g>
-    <g v-else-if="topic === 'Dataset curation'">
+    <g v-else-if="item.collection === 'datasets' || topic === 'Dataset curation'">
       <g v-for="row in 8" :key="row">
         <rect v-for="col in 16" :key="col" :x="15+col*14" :y="11+row*14" width="11" height="11" rx="1.5" fill="currentColor" stroke="none" :opacity=".12+.85*Math.pow(Math.cos(row*.38+col*.48+seed),4)"/>
       </g>

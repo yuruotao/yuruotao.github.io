@@ -1,7 +1,8 @@
 ---
 title: Contact
-email: yuruotao@mail.nankai.edu.cn
-email: yuruotao@outlook.com
+emails:
+  - yuruotao@mail.nankai.edu.cn
+  - yuruotao@outlook.com
 zh:
   title: 联系方式
 ---

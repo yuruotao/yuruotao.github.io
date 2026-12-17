@@ -18,16 +18,26 @@ const entries = Object.entries({ ...files, ...summaries }).map(([file, data]) =>
   return { key, section, slug, parent, data, load: articles[file], path: key === 'index' ? '/' : '/' + key + '/' }
 })
 
-export const pages = entries.filter(entry => entry.key !== 'news')
+// Data source entries link directly to their providers and need no article routes.
+const catalogues = new Set(entries.filter(entry => entry.data.en.collection === 'datasets').map(entry => entry.key))
+export const pages = entries.filter(entry => entry.key !== 'news' && !catalogues.has(entry.parent))
 export const asset = url => url?.replace(/^\/(?!\/)/, import.meta.env.BASE_URL)
 
 export function useContent() {
   const language = inject('language')
   const t = (en, zh) => language.value === 'zh' ? zh : en
+  const collectionCount = (kind, count) => {
+    if (kind === 'datasets') return t(`${count} data source${count === 1 ? '' : 's'}`, `${count} 个数据源`)
+    if (kind === 'courses') return t(`${count} course${count === 1 ? '' : 's'}`, `${count} 门课程`)
+    return t(`${count} competition report${count === 1 ? '' : 's'}`, `${count} 篇竞赛报告`)
+  }
   const site = computed(() => {
     const all = entries.map(({ data, ...entry }) => {
       const fields = data[language.value]
-      const searchText = [data.en.title, data.zh.title, data.en.summary, data.zh.summary].join(' ')
+      const searchText = [
+        data.en.title, data.zh.title, data.en.summary, data.zh.summary,
+        ...(fields.links || []).flatMap(link => [link.label, link.zh]),
+      ].join(' ')
       return { ...fields, ...entry, searchText, title: fields.title || entry.slug || entry.key }
     })
     const byKey = Object.fromEntries(all.map(item => [item.key, item]))
@@ -41,5 +51,5 @@ export function useContent() {
     }
     return byKey
   })
-  return { site, t, language }
+  return { site, t, language, collectionCount }
 }

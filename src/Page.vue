@@ -81,7 +81,9 @@ const related = computed(() => (page.value.related || []).map(slug => site.value
         <a v-if="page.pdf" class="primary" :href="asset(page.pdf)" download>{{ t('Download CV (PDF)','下载英文简历 (PDF)') }} ↓</a>
       </div>
       <div class="prose" v-html="page.html"></div>
-      <a v-if="page.email" class="email" :href="'mailto:' + page.email">{{ page.email }} ↗</a>
+      <div v-if="page.emails || page.email" class="emails">
+        <a v-for="address in page.emails || [page.email]" :key="address" class="email" :href="'mailto:' + address">{{ address }} ↗</a>
+      </div>
       <Projects v-if="page.key === 'projects'" :items="page.items" archive/>
       <Papers v-if="page.key === 'publications'" :items="page.items" archive/>
     </section>
