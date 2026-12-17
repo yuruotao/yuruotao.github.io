@@ -16,7 +16,7 @@ zh:
 
 College of Electronic Information and Optical Engineering, Nankai University · Tianjin, China
 
-Supervisors · [Prof. Wentao Xu](https://ceo.nankai.edu.cn/szll/gdzbmqjyjsyjs/xwt.htm) (neuromorphic devices) and [Dr. Yu Cheng](https://ceo.nankai.edu.cn/szll/gdzbmqjyjsyjs/cy.htm) (iontronics and electronic skin)
+Supervisors · [Prof. Wentao Xu](https://ceo.nankai.edu.cn/szll/gdzbmqjyjsyjs/xwt.htm) (physical reservoir, optoelectronic devices) and [Dr. Yu Cheng](https://ceo.nankai.edu.cn/szll/gdzbmqjyjsyjs/cy.htm) (iontronics, tactile sensing, electronic skin)
 
 ### September 2020 – June 2024
 
@@ -24,7 +24,7 @@ Supervisors · [Prof. Wentao Xu](https://ceo.nankai.edu.cn/szll/gdzbmqjyjsyjs/xw
 
 School of Electrical Engineering, Guangxi University · Nanning, China
 
-Supervisors · [Dr. Bo Li](https://prof.gxu.edu.cn/teacherDetails/47c700b5-c2a9-42be-9883-03d7bc6477ce) (electric vehicles and smart grids) and [Prof. Jinghua Li](https://prof.gxu.edu.cn/teacherDetails/91e9a3de-75a0-461f-a8e9-b92f5be80f68) (grid dispatch and control)
+Supervisors · [Dr. Bo Li](https://prof.gxu.edu.cn/teacherDetails/47c700b5-c2a9-42be-9883-03d7bc6477ce) (electric vehicles, transportation electrification, and smart grids) and [Prof. Jinghua Li](https://prof.gxu.edu.cn/teacherDetails/91e9a3de-75a0-461f-a8e9-b92f5be80f68) (grid dispatch and control)
 
 ## Research experience
 
