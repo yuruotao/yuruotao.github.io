@@ -21,13 +21,13 @@ def verify(file, entry):
     return checksum.hexdigest() == entry['sha256']
 
 
-def fetch(pair):
+def fetch(pair, *, preserve_cv=True):
     key, entry = pair
     path = (PUBLIC / key.lstrip('/')).resolve()
     if PUBLIC not in path.parents:
         raise ValueError(key)
-    # The compact CV is regenerated from Markdown when publishing.
-    if key == '/Ruotao-Yu-CV.pdf' and path.is_file():
+    # The publish step selects either a Drive download or a Markdown-generated CV.
+    if preserve_cv and key == '/Ruotao-Yu-CV.pdf' and path.is_file():
         return
     if verify(path, entry):
         return

@@ -1,9 +1,11 @@
 ---
 title: Ruotao Yu
 portrait: /images/portrait.png
+researchHeading: Current research
 role: M.S. candidate in Electronic Science and Technology
 affiliation: Nankai University · Tianjin, China
 zh:
+  researchHeading: 在研课题
   role: 电子科学与技术硕士研究生
   affiliation: 南开大学 · 中国天津
 ---

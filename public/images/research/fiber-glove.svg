@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="224" viewBox="0 0 400 224" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Finger bending, optical readout and a robotic hand</title>
+  <defs>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r=".8" fill="#897f71" opacity=".24"/>
+    </pattern>
+    <linearGradient id="ivory" x2=".85" y2="1">
+      <stop stop-color="#ffffff"/><stop offset="1" stop-color="#e3ddd4"/>
+    </linearGradient>
+    <linearGradient id="red" x2=".85" y2=".55">
+      <stop stop-color="#db6262"/><stop offset="1" stop-color="#9e1e28"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto">
+      <path d="M0 0 5 3 0 6Z" fill="#ad2330"/>
+    </marker>
+    <g id="finger">
+      <rect x="-5" y="-63" width="10" height="66" rx="4" fill="#766e6a"/>
+      <rect x="-8" y="-77" width="16" height="23" rx="7" fill="url(#ivory)"/>
+      <rect x="-9" y="-48" width="18" height="17" rx="4" fill="url(#ivory)"/>
+      <rect x="-9" y="-25" width="18" height="24" rx="4" fill="url(#ivory)"/>
+      <g fill="#b3222e" stroke="none"><circle cy="-51" r="4"/><circle cy="-28" r="4"/></g>
+    </g>
+  </defs>
+  <rect width="400" height="224" fill="#f5f2ec"/>
+  <rect width="400" height="224" fill="url(#dots)"/>
+  <g stroke="#514a47" stroke-width="1.6">
+    <path fill="url(#ivory)" d="M69 178Q67 157 50 141L24 111Q18 102 27 96Q35 92 44 103L57 115 46 60Q44 46 54 45Q63 43 66 56L75 94 72 36Q71 23 83 23Q93 23 93 35L95 91 99 42Q100 31 110 32Q120 33 119 45L116 99 125 69Q128 58 137 60Q146 62 143 74L135 118Q134 146 123 163L122 178Z"/>
+    <path fill="#d6cec4" d="M65 174Q96 168 126 174L126 198H65Z"/>
+    <path d="M61 119Q76 121 79 136M55 80L65 78M77 65H88M104 69H113M127 95L135 97" stroke="#a79c90"/>
+    <path fill="url(#red)" d="M75 166H115V191H75Z"/>
+  </g>
+  <g stroke="#b3222e" stroke-width="2.6">
+    <path d="M30 103 72 147Q80 154 81 166M55 54 68 111Q70 119 80 130Q88 137 88 166M82 33 85 101Q85 111 90 121Q95 131 95 166M109 42 106 107Q102 120 102 138V166M134 70 124 115Q123 122 116 132Q109 142 109 166"/>
+    <g fill="white" stroke-width="2">
+      <circle cx="30" cy="103" r="3"/><circle cx="55" cy="54" r="3"/><circle cx="82" cy="33" r="3"/>
+      <circle cx="109" cy="42" r="3"/><circle cx="134" cy="70" r="3"/>
+    </g>
+    <path d="M82 178H108M82 183H97" stroke="#ffddd5" stroke-width="2"/>
+  </g>
+  <g stroke="#b3222e">
+    <path d="M151 112H165M225 112H245" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M176 105V119M185 96V128M194 85V139M203 100V124M212 91V133M221 106V118" stroke-width="4"/>
+  </g>
+  <g stroke="#514a47" stroke-width="1.7">
+    <use href="#finger" transform="translate(282 103) rotate(-12) scale(1 .85)"/>
+    <use href="#finger" transform="translate(306 99) rotate(-3)"/>
+    <use href="#finger" transform="translate(330 101) rotate(5) scale(1 .90)"/>
+    <use href="#finger" transform="translate(354 107) rotate(13) scale(.94 .68)"/>
+    <use href="#finger" transform="translate(282 143) rotate(-48) scale(1 .72)"/>
+    <rect x="293" y="157" width="49" height="24" rx="8" fill="#827b70"/>
+    <path d="M271 106L281 96 344 98 364 110 355 148 337 170H298L275 146Z" fill="url(#ivory)"/>
+    <path d="M282 113 291 106 340 108 351 117 344 143 332 158H304L286 140Z" fill="#dbd5cc"/>
+    <path d="M286 180H350V198H286Z" fill="url(#ivory)"/>
+    <path d="M299 183V195M307 183V195M315 183V195M323 183V195M331 183V195M339 183V195" stroke="#9f9486"/>
+    <circle cx="317" cy="132" r="16" fill="#fffaf4"/>
+    <circle cx="317" cy="132" r="9" fill="url(#red)" stroke="none"/>
+    <path d="M317 124V140M309 132H325" stroke="white" stroke-width="1"/>
+  </g>
+</svg>

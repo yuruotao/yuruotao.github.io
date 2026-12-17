@@ -2,6 +2,7 @@
 title: Curriculum vitae
 nav: CV
 pdf: /Ruotao-Yu-CV.pdf
+pdfSource: drive
 zh:
   title: 个人简历
   nav: 简历
@@ -13,12 +14,9 @@ zh:
 
 **M.S. in Electronic Science and Technology**
 
-College of Electronic and Optical Engineering, Nankai University · Tianjin, China
+College of Electronic Information and Optical Engineering, Nankai University · Tianjin, China
 
-My graduate research explores how devices can combine sensing and computation, from optical synapses to flexible pressure sensors.
-
-- **Prof. Wentao Xu** · Supervisor for physical reservoir computing, electronic devices and neuromorphic computing.
-- **Asst. Prof. Yu Cheng** · Supervisor for iontronic electronics and electronic skin.
+Supervisors · [Prof. Wentao Xu](https://ceo.nankai.edu.cn/szll/gdzbmqjyjsyjs/xwt.htm) (neuromorphic devices) and [Dr. Yu Cheng](https://ceo.nankai.edu.cn/szll/gdzbmqjyjsyjs/cy.htm) (iontronics and electronic skin)
 
 ### September 2020 – June 2024
 
@@ -26,16 +24,34 @@ My graduate research explores how devices can combine sensing and computation, f
 
 School of Electrical Engineering, Guangxi University · Nanning, China
 
-I studied the relationship between transportation networks and power systems, including how electric vehicle charging affects grid planning.
+Supervisors · [Dr. Bo Li](https://prof.gxu.edu.cn/teacherDetails/47c700b5-c2a9-42be-9883-03d7bc6477ce) (electric vehicles and smart grids) and [Prof. Jinghua Li](https://prof.gxu.edu.cn/teacherDetails/91e9a3de-75a0-461f-a8e9-b92f5be80f68) (grid dispatch and control)
 
-- **Asst. Prof. Bo Li** · Supervisor for electric vehicles, transportation systems and smart grids.
-- **Prof. Jinghua Li** · Supervisor for smart grid dispatch and control.
+## Research experience
+
+### Who lives close to a charger?
+
+I joined Dr. Bo Li’s group at Guangxi University as a research assistant. I collected data and built optimization models to help plan where charging stations should go and how they should operate. One of my first challenges was getting records from different sources to line up in time and space. I helped match [hourly electricity use](/publications/residential-load/) in 23 Guangxi communities with local weather and assemble nine years of [traffic counts](/publications/highway-traffic/) from 2,042 sensors on New Zealand highways. We published both datasets in *Scientific Data*.
+
+As I worked with these records, I began to wonder whose trip actually gets shorter when a city adds chargers.
+
+We used web crawlers to collect station locations and matched them to buildings across 337 Chinese cities. A station that looks close on a map can be a long drive away, so we used a routing API to rank nearby stations by driving distance. We compared the five nearest public charging stations with the five nearest petrol stations for each building. In our [study of charging access](/publications/charging-access/), we found that most people lived closer to a charger than to a petrol station. Yet access to chargers was less equal, partly because so many clustered in densely populated urban areas.
+
+### Building the tools I needed in the lab
+
+At Guangxi, I worked with years of recorded data. When I joined Prof. Wentao Xu’s group at Nankai, my first challenge was to capture every reading from a single long experiment. The instruments had separate controls, and a long recording could fill the computer’s memory. I wrote PySide and PyQt applications to coordinate the instruments and save readings directly to a local SQL database.
+
+Our test setup could measure only one device at a time. To see how an entire array responded, I moved from writing software to designing printed circuit boards that could measure capacitance, current and voltage across multiple channels.
+
+### What can a sensor tell us over time?
+
+As I wrote the test software, I became curious about what we could learn from a light sensor after the light changed. I wrote software and prepared data for [image restoration simulations](/publications/adaptive-exposure/) that used the sensor’s response over time to recover details lost in shadow or glare.
+
+Working with Dr. Yu Cheng on touch, I found that even the way we pressed a sensor against a material changed what we could learn from it. I ran experiments with a hemispherical iontronic sensor and trained a model to [recognize material softness](/publications/softness-sensing/) from the pressure curve during each press. When we pressed to a fixed depth, the model distinguished softness levels with 96.5% mean accuracy, compared with 84.7% when we applied a fixed force.
 
 ## Awards
 
 - **2026** · BYD Automobile Scholarship, Nankai University (1%)
-- **2022, 2023** · Meritorious Winner, Mathematical Contest in Modeling (5%)
-- **2022, 2023** · First Prize, Chinese Mathematics Competition (6%)
+- **2026, 2025** · Gongneng Scholarship (Second Class), Nankai University
 
 ## Standardized test scores
 
@@ -93,10 +109,7 @@ Listening 8.0 · Reading 9.0 · Writing 7.0 · Speaking 6.0
 
 南开大学电子信息与光学工程学院 · 中国天津
 
-硕士期间，我研究如何在器件中结合感知与计算，涉及光突触和柔性压力传感器等方向。
-
-- **导师 Wentao Xu 教授** · 物理储备池计算、电子器件与神经形态计算。
-- **导师 Yu Cheng 助理教授** · 离子电子学与电子皮肤。
+导师 · [徐文涛教授](https://ceo.nankai.edu.cn/szll/gdzbmqjyjsyjs/xwt.htm)（神经形态器件）、[程雨博士](https://ceo.nankai.edu.cn/szll/gdzbmqjyjsyjs/cy.htm)（离子电子学与电子皮肤）
 
 ### 2020 年 9 月 – 2024 年 6 月
 
@@ -104,16 +117,34 @@ Listening 8.0 · Reading 9.0 · Writing 7.0 · Speaking 6.0
 
 广西大学电气工程学院 · 中国南宁
 
-本科期间，我研究交通网络与电力系统之间的联系，包括电动汽车充电对电网规划的影响。
+导师 · [黎博博士](https://prof.gxu.edu.cn/teacherDetails/47c700b5-c2a9-42be-9883-03d7bc6477ce)（电动汽车与智能电网）、[黎静华教授](https://prof.gxu.edu.cn/teacherDetails/91e9a3de-75a0-461f-a8e9-b92f5be80f68)（电网调度与控制）
 
-- **导师 Bo Li 助理教授** · 电动汽车、交通系统与智能电网。
-- **导师 Jinghua Li 教授** · 智能电网调度与控制。
+## 科研经历
+
+### 谁离充电站更近？
+
+在广西大学黎博博士课题组做科研助理时，我一边收集数据，一边建立优化模型，研究充电站建在哪里、如何运行。真正花时间的是把不同来源的记录一一对齐。我参与整理的两套数据集后来发表于 *Scientific Data*。其中一套将广西 23 个小区的[逐小时用电量](/publications/residential-load/)与当地气象记录相匹配，另一套汇集了新西兰公路上 2,042 个传感器采集的[交通流量数据](/publications/highway-traffic/)，时间跨度长达九年。
+
+整理这些数据时，我开始好奇，城市里新建了这么多充电站，究竟谁能因此少开一段路？
+
+我们用爬虫收集公共充电站和加油站的位置，再与全国 337 座城市的建筑物位置进行匹配。地图上看着近，开车过去却可能要绕远。于是，我们调用路径规划接口，按实际行车距离为每栋建筑附近的站点排序，分别比较最近的五座公共充电站和五座加油站。[这项研究](/publications/charging-access/)发现，对大多数人而言，充电站比加油站更近，但由于充电站更集中在人口稠密的城区，不同地区之间的便利程度差距也更大。
+
+### 为实验室搭建测试平台
+
+在广西大学，我常常一次处理好几年的数据。到了南开大学徐文涛教授课题组，我首先得想办法把一次长时间实验的数据完整地保存下来。几台仪器各有一套控制软件，连续采集的数据还可能占满电脑内存。我用 PySide 和 PyQt 编写程序，让仪器协同工作，并把读数实时写入本地 SQL 数据库。
+
+原来的平台一次只能测一个器件。为了观察整个传感器阵列的响应，我从写软件转向设计印制电路板，采集多通道的电容、电流和电压信号。
+
+### 信号随时间的变化能告诉我们什么？
+
+写测试软件让我有机会仔细观察外界刺激改变后，器件的响应如何随时间变化。我开始琢磨能用这些变化做些什么。在[图像复原研究](/publications/adaptive-exposure/)中，我负责软件开发和数据整理，通过仿真研究如何利用光敏器件的动态响应，找回曝光不足或过度的图像中丢失的细节。
+
+在程雨博士的指导下研究触觉感知时，我发现，哪怕只是改变按压方式，也会影响我们能从信号中读出什么。我用半球形离子式压力传感器做按压实验，训练模型根据整个按压过程中的压力曲线[辨别材料的软硬](/publications/softness-sensing/)。每次施加相同的力时，模型的平均准确率为 84.7%。改为每次按下相同的深度后，平均准确率提高到了 96.5%。
 
 ## 获奖经历
 
 - **2026** · 南开大学比亚迪汽车奖学金（1%）
-- **2022、2023** · 美国大学生数学建模竞赛 Meritorious Winner（5%）
-- **2022、2023** · 全国大学生数学竞赛一等奖（6%）
+- **2026、2025** · 南开大学公能奖学金（二等）
 
 ## 标准化考试成绩
 

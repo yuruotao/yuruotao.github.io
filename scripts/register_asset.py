@@ -15,8 +15,8 @@ parser.add_argument('url', help='Site path, e.g. /papers/my-paper/figure.png')
 parser.add_argument('file', type=Path, help='Original local file')
 parser.add_argument('share', help='Google Drive link to the individual file')
 args = parser.parse_args()
-if not re.fullmatch(r'/(?:archive/[^?#]+|papers/[^?#]+|images/portrait)\.(?:pdf|png|jpg|jpeg|dwg|xlsx|rar|zip)', args.url) or '..' in args.url.split('/'):
-    parser.error('Choose an archive, paper or portrait path.')
+if not re.fullmatch(r'/(?:Ruotao-Yu-CV\.pdf|(?:archive/[^?#]+|papers/[^?#]+|images/portrait)\.(?:pdf|png|jpg|jpeg|dwg|xlsx|rar|zip))', args.url) or '..' in args.url.split('/'):
+    parser.error('Choose a CV, archive, paper or portrait path.')
 link = urlparse(args.share)
 if link.hostname != 'drive.google.com':
     parser.error('Use a Google Drive file link.')

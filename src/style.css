@@ -182,8 +182,14 @@ footer span { margin-right: auto }
 .matches { color: var(--muted); font-size: .88rem; padding: 12px 0 16px; border-bottom: 1px solid var(--line); margin-bottom: 26px }
 .cv .prose { max-width: none; margin-top: 48px }
 .cv .prose h2 { margin: 1.2em 0 .6em }
+.cv .prose > h3 { margin: 1.45em 0 .55em; font-size: 1.42rem }
+.cv .prose > h3 + p { margin-top: 0 }
+.cv .prose > p + p { margin-top: .85em }
+.cv .education p:has(a) { font-size: .95rem; text-align: start; text-wrap: pretty }
+.cv .education a { white-space: nowrap }
+.cv .education:lang(zh) p { text-wrap: pretty }
 .cv .prose ul { font-size: .96rem }
-.cv .prose p + p { margin-top: .35em }
+.cv .education p + p { margin-top: .35em }
 .cv .prose p:has(> strong:only-child) { margin-top: 1.2em }
 @media(max-width: 730px) {
   .paper { grid-template-columns: 100%; gap: 18px }

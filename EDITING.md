@@ -6,12 +6,18 @@ The website reads files under `content/`. Edit them locally or directly in GitHu
 | --- | --- |
 | Name, portrait, role, introductory paragraphs | `content/index.md` |
 | Home news | `content/news.md` |
+| Current research heading | `researchHeading` in `content/index.md` |
+| Homepage research summaries | `content/research/<slug>.md` |
 | Project introduction and homepage selection size | `content/projects.md` |
 | Each project's card and page | `content/projects/<slug>.md` |
 | Publication introduction and homepage selection size | `content/publications.md` |
 | Each paper's citation, summary and page | `content/publications/<slug>.md` |
 | Education, awards, scores and PDF URL | `content/cv.md` |
 | Public email address and affiliation | `content/contact.md` |
+
+## Current research
+
+Add one Markdown file under `content/research/` per study. Copy an existing entry for its title, order, graphical abstract (`toc`), image description (`tocAlt`) and Chinese fields. Separate the two summaries with `<!-- zh -->`. The homepage displays them in ascending order after News. These entries have no detail page and do not count as publications. Keep private manuscripts outside the repository.
 
 ## Add a project
 
@@ -122,7 +128,9 @@ The first section in each language is the education timeline. After `<!-- detail
 
 ## CV download
 
-GitHub Actions regenerates the English PDF from the first half of `content/cv.md` before each deployment. The renderer supports headings, paragraphs, bold and bullet lists. For a local refresh, install ReportLab and PyYAML in a Python environment and run `python scripts/cv.py` before building. Set `pdf` to another URL if you prefer a separate document.
+With `pdfSource: drive` in `content/cv.md`, the website uses the verified PDF from the Drive manifest. Web CV edits, including the narrative and awards, leave that document alone. To replace it, register the new file at `/Ruotao-Yu-CV.pdf` using the instructions below. Both sites check the file on deployment.
+
+To generate a PDF from the web CV instead, set `pdfSource: markdown`. The renderer reads the English content before `<!-- details -->`. For a local refresh, install the packages in `requirements.txt` and run `python scripts/cv.py` before building.
 
 ## Files on Google Drive
 
@@ -136,7 +144,7 @@ python3 scripts/register_asset.py /papers/my-paper/figure.png ~/Downloads/figure
 
 Commit the manifest and the Markdown. A text-only edit just needs the Markdown commit. When replacing a file, keep the old version available until the new deployment passes. The site only publishes versions whose checksums match. Removing a file also requires removing its entry and any references.
 
-Visitors request the files through the site's own paths. Netlify retrieves them from Drive, verifies the bytes and caches them. Range requests and failed Drive requests use the verified build copy. GitHub Pages is static and uses those same build copies. The PDF reader and site icons are bundled locally. The CV is regenerated from Markdown for production.
+Visitors request the files through the site's own paths. Netlify retrieves them from Drive, verifies the bytes and caches them. Range requests and failed Drive requests use the verified build copy. GitHub Pages is static and uses those same build copies. The PDF reader and site icons are bundled locally. The CV download uses the source selected in `content/cv.md`.
 
 The download cache under `public/` is ignored by Git. The two build commands populate it automatically. A clean development setup needs Python 3, curl and Git as well as Node. For a separate backup folder, run `python3 scripts/prepare_drive.py ~/Downloads/website-yuruotao` with a new destination.
 

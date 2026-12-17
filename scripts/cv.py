@@ -1,4 +1,4 @@
-"""Render the English CV from the site's Markdown for GitHub Pages."""
+"""Prepare the CV download from Drive or generate it from the English web CV."""
 from pathlib import Path
 from html import escape
 import re
@@ -19,10 +19,16 @@ def read(name):
 
 name = read('index')[0]['title']
 meta, content = read('cv')
+if meta.get('pdfSource') == 'drive':
+    # Keep the public download independent of edits to the bilingual web CV.
+    from drive import FILES, fetch
+    fetch((meta['pdf'], FILES[meta['pdf']]), preserve_cv=False)
+    raise SystemExit(0)
+
 red = HexColor('#aa2029')
 ink = HexColor('#262022')
 doc = SimpleDocTemplate(str(ROOT / 'public/Ruotao-Yu-CV.pdf'), pagesize=A4,
-                        topMargin=90, bottomMargin=54, leftMargin=46, rightMargin=46,
+                        topMargin=82, bottomMargin=49, leftMargin=46, rightMargin=46,
                         title=f'{name} — {meta["title"]}', author=name)
 
 
@@ -48,11 +54,23 @@ def style(font, size, leading, before, color=ink, **options):
                           spaceBefore=before, textColor=color, **options)
 
 
-heading = style('Times-Bold', 20, 26, 22, red, keepWithNext=True, spaceAfter=4)
-date = style('Helvetica-Bold', 10.5, 16, 15, red, keepWithNext=True)
-degree = style('Helvetica-Bold', 12.5, 17, 7, keepWithNext=True)
-body = style('Helvetica', 11, 16, 5)
-bullet = style('Helvetica', 11, 16, 6, leftIndent=13, bulletColor=red)
+heading = style('Times-Bold', 17, 20, 10, red, keepWithNext=True, spaceAfter=1)
+date = style('Helvetica-Bold', 10.5, 14, 7, ink, keepWithNext=True)
+degree = style('Helvetica-Bold', 11, 14, 3, keepWithNext=True)
+body = style('Helvetica', 10.25, 13.25, 3)
+bullet = style('Helvetica', 10.25, 13.25, 3, leftIndent=13, bulletColor=red)
+
+def inline(line):
+    def link(match):
+        title, target = match.groups()
+        if target.startswith('/'):
+            target = 'https://yuruotao.com' + target
+        return f'<link href="{target}" color="#aa2029"><u>{title}</u></link>'
+
+    text = re.sub(r'\[([^\]]+)\]\((https://[^\s)]+|/(?!/)[^\s)]*)\)', link, escape(line))
+    text = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', text)
+    return re.sub(r'\*([^*]+)\*', r'<i>\1</i>', text)
+
 
 story = []
 for line in content.splitlines():
@@ -63,6 +81,6 @@ for line in content.splitlines():
         if line.startswith(prefix):
             line, kind = line[len(prefix):], fmt
             break
-    text = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', escape(line))
+    text = inline(line)
     story.append(Paragraph(text, kind, bulletText='•' if kind is bullet else None))
 doc.build(story, onFirstPage=frame, onLaterPages=frame)

@@ -4,6 +4,7 @@ import { useRoute } from 'vue-router'
 import { asset, useContent } from './content'
 import Collection from './components/Collection.vue'
 import Publication from './components/Publication.vue'
+import CurrentResearch from './components/CurrentResearch.vue'
 import Tags from './components/Tags.vue'
 import Graphic from './components/Graphic.vue'
 import Papers from './components/Papers.vue'
@@ -39,6 +40,7 @@ const related = computed(() => (page.value.related || []).map(slug => site.value
         </div>
         <VisitorMap :zh="language === 'zh'"/>
       </section>
+      <CurrentResearch :heading="page.researchHeading"/>
       <section v-for="key in ['publications','projects']" :key="key" class="band">
         <div class="section-heading">
           <h2>{{ site[key].heading || site[key].title }}</h2>

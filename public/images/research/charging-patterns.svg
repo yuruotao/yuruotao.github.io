@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="224" viewBox="0 0 400 224" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Four cities, hourly patterns of public charging</title>
+  <defs>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r=".8" fill="#897f71" opacity=".24"/>
+    </pattern>
+    <linearGradient id="ivory" x2=".85" y2="1">
+      <stop stop-color="#ffffff"/><stop offset="1" stop-color="#e3ddd4"/>
+    </linearGradient>
+    <linearGradient id="red" x2=".85" y2=".55">
+      <stop stop-color="#db6262"/><stop offset="1" stop-color="#9e1e28"/>
+    </linearGradient>
+    <g id="moon" fill="#b3a8cb" stroke="#685494" stroke-width="1.3">
+      <path d="M1-7A7.2 7.2 0 1 0 7 2A7 7 0 0 1 1-7Z"/>
+    </g>
+  </defs>
+  <rect width="400" height="224" fill="#f5f2ec"/>
+  <rect width="400" height="224" fill="url(#dots)"/>
+  <g stroke="#998c82" stroke-width="1.2">
+    <path d="M18 171V97H42V78H68V112H114V50H148V108H170V171Z" fill="#e6e1da"/>
+    <path d="M25 107H33M25 117H33M25 127H33M123 61H139M123 70H139M123 79H139M18 171H174"/>
+  </g>
+  <g stroke="#5e5250" stroke-width="1.8">
+    <path d="M110 120C114 144 104 180 128 180C156 180 134 136 147 113" stroke-width="4"/>
+    <g transform="translate(148 114) rotate(22)">
+      <path d="M-5-19V-26M5-19V-26" stroke-width="3"/>
+      <path d="M-10-19H10V-8Q10-3 4 0V5H-4V0Q-10-3-10-8Z" fill="url(#red)"/>
+    </g>
+    <rect x="46" y="43" width="66" height="137" rx="7" fill="url(#ivory)"/>
+    <path d="M46 66V50Q46 43 53 43H105Q112 43 112 50V66Z" fill="url(#red)"/>
+    <rect x="55" y="76" width="48" height="27" rx="3" fill="#534c4a"/>
+    <path d="M63 84V95M70 84V95M77 84V95M84 84V95" stroke="#b2d7d5" stroke-width="4"/>
+    <path d="M81 111 65 136H77L74 152 92 126H80Z" fill="#b3222e" stroke="#b3222e"/>
+    <rect x="39" y="174" width="80" height="11" rx="2" fill="#c3b9ae"/>
+  </g>
+  <path d="M183 115H203" stroke="#ad2330" stroke-width="1.7"/>
+  <path d="M201 110 210 115 201 120Z" fill="#ad2330"/>
+  <use href="#moon" x="237" y="43"/>
+  <use href="#moon" x="362" y="43"/>
+  <g transform="translate(299 43)" stroke="#ad7b3d" stroke-width="1.5">
+    <circle r="5" fill="#edc998"/><path d="M0-9V-12M0 9V12M9 0H12M-9 0H-12M6 6L9 9M-6-6L-9-9M-6 6L-9 9M6-6L9-9"/>
+  </g>
+  <g fill="#ac222c">
+    <g transform="translate(222 65)">
+      <rect x="0" width="11" height="21" rx="2" opacity="0.12"/>
+      <rect x="13" width="11" height="21" rx="2" opacity="0.12"/>
+      <rect x="26" width="11" height="21" rx="2" opacity="0.12"/>
+      <rect x="39" width="11" height="21" rx="2" opacity="0.23"/>
+      <rect x="52" width="11" height="21" rx="2" opacity="0.43"/>
+      <rect x="65" width="11" height="21" rx="2" opacity="0.69"/>
+      <rect x="78" width="11" height="21" rx="2" opacity="0.23"/>
+      <rect x="91" width="11" height="21" rx="2" opacity="0.23"/>
+      <rect x="104" width="11" height="21" rx="2" opacity="0.95"/>
+      <rect x="117" width="11" height="21" rx="2" opacity="0.69"/>
+      <rect x="130" width="11" height="21" rx="2" opacity="0.43"/>
+      <rect x="143" width="11" height="21" rx="2" opacity="0.23"/>
+    </g>
+    <g transform="translate(222 91)">
+      <rect x="0" width="11" height="21" rx="2" opacity="0.23"/>
+      <rect x="13" width="11" height="21" rx="2" opacity="0.12"/>
+      <rect x="26" width="11" height="21" rx="2" opacity="0.12"/>
+      <rect x="39" width="11" height="21" rx="2" opacity="0.12"/>
+      <rect x="52" width="11" height="21" rx="2" opacity="0.23"/>
+      <rect x="65" width="11" height="21" rx="2" opacity="0.43"/>
+      <rect x="78" width="11" height="21" rx="2" opacity="0.95"/>
+      <rect x="91" width="11" height="21" rx="2" opacity="0.69"/>
+      <rect x="104" width="11" height="21" rx="2" opacity="0.43"/>
+      <rect x="117" width="11" height="21" rx="2" opacity="0.95"/>
+      <rect x="130" width="11" height="21" rx="2" opacity="0.69"/>
+      <rect x="143" width="11" height="21" rx="2" opacity="0.43"/>
+    </g>
+    <g transform="translate(222 117)">
+      <rect x="0" width="11" height="21" rx="2" opacity="0.12"/>
+      <rect x="13" width="11" height="21" rx="2" opacity="0.12"/>
+      <rect x="26" width="11" height="21" rx="2" opacity="0.23"/>
+      <rect x="39" width="11" height="21" rx="2" opacity="0.43"/>
+      <rect x="52" width="11" height="21" rx="2" opacity="0.95"/>
+      <rect x="65" width="11" height="21" rx="2" opacity="0.69"/>
+      <rect x="78" width="11" height="21" rx="2" opacity="0.43"/>
+      <rect x="91" width="11" height="21" rx="2" opacity="0.43"/>
+      <rect x="104" width="11" height="21" rx="2" opacity="0.69"/>
+      <rect x="117" width="11" height="21" rx="2" opacity="0.95"/>
+      <rect x="130" width="11" height="21" rx="2" opacity="0.43"/>
+      <rect x="143" width="11" height="21" rx="2" opacity="0.12"/>
+    </g>
+    <g transform="translate(222 143)">
+      <rect x="0" width="11" height="21" rx="2" opacity="0.23"/>
+      <rect x="13" width="11" height="21" rx="2" opacity="0.12"/>
+      <rect x="26" width="11" height="21" rx="2" opacity="0.12"/>
+      <rect x="39" width="11" height="21" rx="2" opacity="0.23"/>
+      <rect x="52" width="11" height="21" rx="2" opacity="0.43"/>
+      <rect x="65" width="11" height="21" rx="2" opacity="0.69"/>
+      <rect x="78" width="11" height="21" rx="2" opacity="0.95"/>
+      <rect x="91" width="11" height="21" rx="2" opacity="0.43"/>
+      <rect x="104" width="11" height="21" rx="2" opacity="0.23"/>
+      <rect x="117" width="11" height="21" rx="2" opacity="0.69"/>
+      <rect x="130" width="11" height="21" rx="2" opacity="0.95"/>
+      <rect x="143" width="11" height="21" rx="2" opacity="0.23"/>
+    </g>
+  </g>
+  <path d="M222 180H376M370 175 376 180 370 185" stroke="#776c66" stroke-width="1.6"/>
+</svg>
