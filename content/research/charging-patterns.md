@@ -1,11 +1,11 @@
 ---
 title: When are chargers busiest?
 order: 4
-toc: /images/research/charging-patterns.svg
-tocAlt: A public charging station beside four schematic rows showing how charger occupancy varies over a day.
+toc: /images/research/charging-patterns.webp
+tocAlt: The dataset combines hourly charging station records with weather observations after location checks and missing data processing.
 zh:
   title: 充电站何时最忙？
-  tocAlt: 公共充电站旁的四行色块示意四座城市一天中充电桩占用率的变化。
+  tocAlt: 数据集将每小时采集的充电站记录与气象观测数据整合，流程包括位置核验和缺失值处理。
 ---
 
 We’re pairing hourly charger occupancy with prices, charging power and weather in Beijing, Shanghai, Shenzhen and Chongqing to study how demand changes around the Spring Festival.

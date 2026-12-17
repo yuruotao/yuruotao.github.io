@@ -1,11 +1,11 @@
 ---
 title: A detector with tunable memory
 order: 3
-toc: /images/research/perovskite.svg
-tocAlt: Light strikes a layered perovskite and zinc oxide detector. A voltage adjustment changes how the detector retains an image.
+toc: /images/research/perovskite.webp
+tocAlt: Solvent ratios affect perovskite grain growth. The figure shows the junction with zinc oxide and how underexposed and overexposed images change over time.
 zh:
   title: 兼具感光与记忆的光电探测器
-  tocAlt: 光照射钙钛矿和氧化锌组成的异质结，调节偏压可以改变器件对图像信息的保留方式。
+  tocAlt: 溶剂配比对钙钛矿晶粒生长的影响、钙钛矿与氧化锌的异质结结构，以及曝光不足和过度的图像随时间的变化。
 ---
 
 Our perovskite and zinc oxide detector senses light at zero bias. In simulations, we’re testing how adjusting the voltage changes the detector’s memory and helps restore detail in poorly exposed images.

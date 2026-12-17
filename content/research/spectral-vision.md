@@ -1,11 +1,11 @@
 ---
 title: Separating wavelengths by timing
 order: 2
-toc: /images/research/spectral-vision.svg
-tocAlt: Two wavelengths illuminate one sensor. One response fades quickly while the other persists.
+toc: /images/research/spectral-vision.webp
+tocAlt: Flowers under visible and ultraviolet light, a model of the tin oxide and zinc oxide interface, and a wearable UV warning system.
 zh:
   title: 从响应时间分辨光的波长
-  tocAlt: 两种波长的光照射同一器件，一种响应迅速衰减，另一种则持续较久。
+  tocAlt: 可见光与紫外光下的花朵、氧化锡与氧化锌的界面模型，以及可穿戴紫外线预警系统。
 ---
 
 Our sensor retains a trace of ultraviolet light long after its response to visible light fades. We’re using that difference to distinguish wavelengths in mixed light without an optical filter.
