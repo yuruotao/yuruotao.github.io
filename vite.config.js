@@ -53,9 +53,9 @@ function renderNotes(body, renderer) {
     .replace(/<table>[\s\S]*?<\/table>/g, table => '<div class="table-scroll">' + table + '</div>')
     .replace(/(<math display="block">[\s\S]*?<\/math>)(?:\s*<p>\((\d+)\)<\/p>)?/g, (_, eq, number) =>
       '<div class="equation"><div>' + eq + '</div>' + (number ? '<span>(' + number + ')</span>' : '') + '</div>')
-    .replace(/<p>(<img [^>]+>)<\/p>\s*<p>(Figure [\d-]+\.[^<]+)<\/p>/g,
+    .replace(/<p>((?:<a [^>]+>)?<img [^>]+>(?:<\/a>)?)<\/p>\s*<p>((?:Figure [\d-]+\.|图 [\d-]+。)[^<]+)<\/p>/g,
       '<figure>$1<figcaption>$2</figcaption></figure>')
-    .replace(/<p>(Table \d+\.[^<]{1,220})<\/p>/g, '<p class="table-caption">$1</p>')
+    .replace(/<p>((?:Table \d+\.|表 \d+。)[^<]{1,220})<\/p>/g, '<p class="table-caption">$1</p>')
   return { html, outline }
 }
 

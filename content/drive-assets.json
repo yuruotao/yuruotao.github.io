@@ -94,6 +94,51 @@
     "id": "1Dd_Nrtov-POJqPRC6NdLDRA8pP9S9Eur",
     "sha256": "84d2ca9cfcc8913b39e8c67e126f39d335d12adbdd5591e55b5750c7ca1ce61b"
   },
+  "/archive/dancing-with-the-stars/data.zip": {
+    "bytes": 36111,
+    "id": "1sVy-u56bMV0V32JXgBiuDrYhqiKPEIKn",
+    "sha256": "bbf51f2042b60d2d73ef2d9d13891da52b0e07b285325fcfbbbc5f6866afa342"
+  },
+  "/archive/dancing-with-the-stars/figure1.png": {
+    "bytes": 731222,
+    "id": "1-tRWE4JGf8P1Cxna2YoP0ID0kqOtKBO7",
+    "sha256": "98a578624a5cc904288d884fd768d6848954fed1927ee6dc01fa790bdeaebc89"
+  },
+  "/archive/dancing-with-the-stars/figure2.png": {
+    "bytes": 856776,
+    "id": "1N3Cu9X8iiOhLDExQjp5iQM1wKsmL3rDg",
+    "sha256": "d30dfbc558e0a7d7e4787b3af0e92b4035e76ff560decc3248874bfabc926cf6"
+  },
+  "/archive/dancing-with-the-stars/figure3.png": {
+    "bytes": 421651,
+    "id": "1iFdph5_PPVo2jWObhLVimMfj6S8TyGTP",
+    "sha256": "ea39f01f6642091dee973e3b959c2bc8d817fca4c9a8dfd8e0c9387caf1fd30d"
+  },
+  "/archive/dancing-with-the-stars/figure4.png": {
+    "bytes": 918722,
+    "id": "1YUVQcltHTEeo5ECe-J0UJuQsQhsVQYOx",
+    "sha256": "e4c3efc8e7372e0495e4d233b65fb4db99596c0d700dff5da5a8b3dccf7d06f7"
+  },
+  "/archive/dancing-with-the-stars/memo.pdf": {
+    "bytes": 11468890,
+    "id": "1C3ZDyLJH0S5lIc8-rD2dYkG6dWSLOPew",
+    "sha256": "6ba91ea6fa2bb25aec32fd1d1e7bba31218033cd7f940c44e7353e24f6de47df"
+  },
+  "/archive/dancing-with-the-stars/problem-c.pdf": {
+    "bytes": 377405,
+    "id": "1VUxyy84crWcZuXigEsHNzZT4_ZYX6rLi",
+    "sha256": "909a21a38ac03f510804d9de2d9a35fb21230469aabc1a560d5692b29a422e01"
+  },
+  "/archive/dancing-with-the-stars/report.pdf": {
+    "bytes": 13171457,
+    "id": "1hAPXk9ssvXi5vuCpmRRyRmEqcCE2WRO9",
+    "sha256": "c066e7c7429d993cd3f45d08e12b4b07db4fd9d0568560dbd1a580da799ac58c"
+  },
+  "/archive/dancing-with-the-stars/summary.pdf": {
+    "bytes": 117508,
+    "id": "1HW8iVXc4qHwMSls1th7pDPlhR36TScB1",
+    "sha256": "31e6be95576012faf4cce9b338c3fa343e4f668bb3837288b5fe448136866321"
+  },
   "/archive/epidemiology-1.rar": {
     "bytes": 94994,
     "id": "1qfzpLK4VgVoPi8OVB3_fqCqBhdjfOrc2",
