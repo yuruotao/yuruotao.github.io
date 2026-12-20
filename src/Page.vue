@@ -58,7 +58,7 @@ const related = computed(() => (page.value.related || []).map(slug => site.value
       <h1>{{ page.title }}</h1>
       <div class="venue">{{ [page.journal, page.year, page.status].filter(Boolean).join(' · ') }}</div>
       <Tags :item="page"/>
-      <Graphic v-if="!body && !page.collection" :item="page"/>
+      <Graphic v-if="!body && !page.collection && (page.html || page.toc || page.image)" :item="page"/>
       <template v-if="body && !page.collection">
         <p class="venue">{{ t(page.category, site[page.parent].categories?.[page.category] || page.category) }}</p>
         <p class="standfirst">{{ page.summary }}</p>

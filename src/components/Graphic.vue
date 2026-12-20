@@ -27,6 +27,18 @@ const y = (n, size) => 80 + (n - (size + 1)/2) * 26
       <path d="M110 65H234M110 90H234M110 115H234M141 55V126M172 55V126M203 55V126" opacity=".25" stroke-width="1.5"/>
       <path d="M110 101H127C142 101 141 60 154 60S166 118 179 118S193 79 205 79S218 101 234 101" stroke-width="3.5"/>
     </g>
+    <g v-else-if="item.key === 'projects/hardware'" stroke-width="2.5">
+      <rect x="32" y="20" width="216" height="120" rx="8"/>
+      <rect x="110" y="50" width="60" height="60" rx="5" fill="currentColor" fill-opacity=".1"/>
+      <circle cx="121" cy="61" r="3" fill="currentColor" stroke="none"/>
+      <g v-for="angle in [0, 180]" :key="angle" :transform="'rotate(' + angle + ' 140 80)'">
+        <path d="M110 62H92L71 41H56M110 74H65M110 86H85L68 103H54M110 98H98L77 119M126 50V33M140 50V33M154 50V33"/>
+        <g fill="var(--surface)">
+          <circle cx="56" cy="41" r="4"/><circle cx="65" cy="74" r="4"/>
+          <circle cx="54" cy="103" r="4"/><circle cx="77" cy="119" r="4"/>
+        </g>
+      </g>
+    </g>
     <g v-else-if="item.collection === 'courses'" stroke-width="2.5">
       <path d="M40 44H196a18 18 0 0 1 0 36H84a18 18 0 0 0 0 36H240" stroke-dasharray="4 5"/>
       <g v-for="(xy,i) in [[40,44],[142,44],[196,80],[84,80],[142,116],[240,116]]" :key="i">
