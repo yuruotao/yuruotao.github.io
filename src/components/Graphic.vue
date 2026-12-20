@@ -17,6 +17,18 @@ const y = (n, size) => 80 + (n - (size + 1)/2) * 26
       <rect x="56" y="61" width="58" height="61" fill="currentColor" fill-opacity=".12"/>
       <path d="M65 111Q85 86 105 111M66 84L85 70L104 84ZM77 85Q85 106 93 85"/>
     </g>
+    <g v-else-if="item.key === 'projects/examination-equity'" stroke-width="2.5">
+      <path d="M140 54V133M115 139H165M124 133H156M60 72H220" stroke-width="3"/>
+      <circle cx="140" cy="72" r="5" fill="var(--surface)"/>
+      <g v-for="x in [68, 212]" :key="x" :transform="'translate(' + x + ' 72)'">
+        <path d="M-32 39L0 0L32 39"/>
+        <path d="M-32 39H32C25 63-25 63-32 39Z" fill="currentColor" fill-opacity=".14"/>
+        <circle r="3" fill="currentColor"/>
+      </g>
+      <path d="M111 35V49Q140 64 169 49V35M189 31V51"/>
+      <path d="M88 30L140 13L192 30L140 47Z" fill="currentColor" fill-opacity=".14"/>
+      <circle cx="189" cy="54" r="2.5" fill="currentColor"/>
+    </g>
     <g v-else-if="item.collection === 'software'" stroke-width="2.5">
       <rect x="31" y="20" width="218" height="120" rx="7"/>
       <path d="M31 41H249M44 31H45M53 31H54M62 31H63M94 41V140"/>
