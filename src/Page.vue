@@ -3,6 +3,7 @@ import { computed, defineAsyncComponent } from 'vue'
 import { useRoute } from 'vue-router'
 import { asset, useContent } from './content'
 import Collection from './components/Collection.vue'
+import Software from './components/Software.vue'
 import Publication from './components/Publication.vue'
 import CurrentResearch from './components/CurrentResearch.vue'
 import Tags from './components/Tags.vue'
@@ -58,7 +59,7 @@ const related = computed(() => (page.value.related || []).map(slug => site.value
       <div class="venue">{{ [page.journal, page.year, page.status].filter(Boolean).join(' · ') }}</div>
       <Tags :item="page"/>
       <Graphic v-if="!body && !page.collection" :item="page"/>
-      <template v-if="body">
+      <template v-if="body && !page.collection">
         <p class="venue">{{ t(page.category, site[page.parent].categories?.[page.category] || page.category) }}</p>
         <p class="standfirst">{{ page.summary }}</p>
         <nav v-if="body[language].outline.length" class="outline" :aria-label="t('Sections','章节')" :lang="page.bodyLang">
@@ -67,7 +68,8 @@ const related = computed(() => (page.value.related || []).map(slug => site.value
         <div class="prose notes" :lang="page.bodyLang" v-html="body[language].html"></div>
       </template>
       <div v-else class="prose" v-html="page.html"></div>
-      <Collection v-if="page.collection" :page="page"/>
+      <Software v-if="page.collection === 'software'" :items="page.items" :guides="body"/>
+      <Collection v-else-if="page.collection" :page="page"/>
       <a v-if="page.url" :href="asset(page.url)" class="primary">{{ t('Visit project','访问项目') }} ↗</a>
       <section v-if="related.length" class="band">
         <h2>{{ t('Related publications','相关论文') }}</h2>

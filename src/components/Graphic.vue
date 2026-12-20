@@ -17,6 +17,16 @@ const y = (n, size) => 80 + (n - (size + 1)/2) * 26
       <rect x="56" y="61" width="58" height="61" fill="currentColor" fill-opacity=".12"/>
       <path d="M65 111Q85 86 105 111M66 84L85 70L104 84ZM77 85Q85 106 93 85"/>
     </g>
+    <g v-else-if="item.collection === 'software'" stroke-width="2.5">
+      <rect x="31" y="20" width="218" height="120" rx="7"/>
+      <path d="M31 41H249M44 31H45M53 31H54M62 31H63M94 41V140"/>
+      <path d="M45 65H80M45 88H80M45 111H80"/>
+      <g fill="var(--surface)">
+        <circle cx="55" cy="65" r="5"/><circle cx="72" cy="88" r="5"/><circle cx="60" cy="111" r="5"/>
+      </g>
+      <path d="M110 65H234M110 90H234M110 115H234M141 55V126M172 55V126M203 55V126" opacity=".25" stroke-width="1.5"/>
+      <path d="M110 101H127C142 101 141 60 154 60S166 118 179 118S193 79 205 79S218 101 234 101" stroke-width="3.5"/>
+    </g>
     <g v-else-if="item.collection === 'courses'" stroke-width="2.5">
       <path d="M40 44H196a18 18 0 0 1 0 36H84a18 18 0 0 0 0 36H240" stroke-dasharray="4 5"/>
       <g v-for="(xy,i) in [[40,44],[142,44],[196,80],[84,80],[142,116],[240,116]]" :key="i">

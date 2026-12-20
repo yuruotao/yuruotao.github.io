@@ -18,16 +18,25 @@ const entries = Object.entries({ ...files, ...summaries }).map(([file, data]) =>
   return { key, section, slug, parent, data, load: articles[file], path: key === 'index' ? '/' : '/' + key + '/' }
 })
 
-// Data source entries link directly to their providers and need no article routes.
-const catalogues = new Set(entries.filter(entry => entry.data.en.collection === 'datasets').map(entry => entry.key))
+// These collections display their entries on the parent page only.
+const catalogues = new Set(entries.filter(entry => ['datasets', 'software'].includes(entry.data.en.collection)).map(entry => entry.key))
 export const pages = entries.filter(entry => entry.key !== 'news' && !catalogues.has(entry.parent))
 export const asset = url => url?.replace(/^\/(?!\/)/, import.meta.env.BASE_URL)
+
+// Load the Markdown guides together when the software page opens.
+for (const page of pages.filter(entry => entry.data.en.collection === 'software')) {
+  const apps = entries.filter(entry => entry.parent === page.key)
+  page.load = async () => Object.fromEntries(await Promise.all(
+    apps.map(async app => [app.slug, await app.load()]),
+  ))
+}
 
 export function useContent() {
   const language = inject('language')
   const t = (en, zh) => language.value === 'zh' ? zh : en
   const collectionCount = (kind, count) => {
     if (kind === 'datasets') return t(`${count} data source${count === 1 ? '' : 's'}`, `${count} 个数据源`)
+    if (kind === 'software') return t(`${count} application${count === 1 ? '' : 's'}`, `${count} 款软件`)
     if (kind === 'courses') return t(`${count} course${count === 1 ? '' : 's'}`, `${count} 门课程`)
     return t(`${count} competition report${count === 1 ? '' : 's'}`, `${count} 篇竞赛报告`)
   }

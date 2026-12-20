@@ -10,6 +10,8 @@ The website reads files under `content/`. Edit them locally or directly in GitHu
 | Homepage research summaries | `content/research/<slug>.md` |
 | Project introduction and homepage selection size | `content/projects.md` |
 | Each project's card and page | `content/projects/<slug>.md` |
+| Software introduction and project card | `content/projects/software.md` |
+| Applications and their usage guides | `content/projects/software/<slug>.md` |
 | Data source categories and introduction | `content/projects/data.md` |
 | Individual data sources | `content/projects/data/<slug>.md` |
 | Publication introduction and homepage selection size | `content/publications.md` |
@@ -56,6 +58,16 @@ The fields between the first two lines of three dashes use YAML. Quote titles co
 - Add `image` for a project cover and `url` for an external page. Use a direct image URL or a path under public such as `/images/portrait.png`. A Drive share page works as a link, but an image must return the actual image.
 - List the filenames of related publications without the .md extension in `related`.
 - Every entry appears in the full listing. Newer years sort first, then smaller `order` values. Set `featured: true` to prioritize an entry on the homepage, or `featured: false` to keep it off the homepage. The index file's `limit` sets the maximum. All files in project folders are public when deployed.
+
+## Add an application
+
+Copy [the TH2830 entry](content/projects/software/th2830.md) to a new file such as `content/projects/software/my-app.md`. The filename sets its anchor at `/projects/software/#my-app`. The count, jump links and entries on that page update automatically. Each application appears on the same page.
+
+- Set `title`, `order`, `category` and a one-paragraph `summary`. Lower order numbers appear first. Translate the text fields under `zh`.
+- Write the usage instructions in Markdown below the front matter. Put the Chinese version after `<!-- zh -->`. Leave the body empty for an entry without instructions.
+- Remove `trace` when copying an entry unless the built-in simulated `capacitance`, `staircase` or `spectrum` example fits the application. For a screenshot instead, set `image` and `imageAlt`. Both the screenshot and the trace are optional.
+- For an illustrated guide, add `guide` and `guideAlt` as in [the TH2840 entry](content/projects/software/th2840.md). Use a web image path such as `/images/software/my-guide.webp` and translate the image description under `zh`.
+- Set `download` to the public Google Drive file link and `size` to the ZIP size. Use `download: null` and omit the size while a build is pending. Keep the ZIP files on Drive. The built-in `current` and `voltage` traces illustrate the 2400 and MSO5354.
 
 ## Update the data catalogue
 
