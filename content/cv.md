@@ -3,6 +3,35 @@ title: Curriculum vitae
 nav: CV
 pdf: /Ruotao-Yu-CV.pdf
 pdfSource: drive
+journey:
+  - city: Shijiazhuang
+    lat: 38.04139
+    lon: 114.47861
+    labelSide: left
+    period: Starting point
+    note: From here in Hebei, I headed south to Nanning to study electrical engineering at Guangxi University.
+    zh:
+      city: 石家庄
+      period: 起点
+      note: 从河北石家庄出发，我一路南下，来到南宁，在广西大学学习电气工程及其自动化。
+  - city: Nanning, Guangxi
+    lat: 22.81667
+    lon: 108.31667
+    period: 2020 – 2024
+    note: At Guangxi University, I worked with traffic and electricity data and helped plan where to build electric vehicle charging stations.
+    zh:
+      city: 广西南宁
+      period: 2020 – 2024
+      note: 在广西大学读本科时，我整理交通流量和用电数据，也参与了电动汽车充电站的选址研究。
+  - city: Tianjin
+    lat: 39.14222
+    lon: 117.17667
+    period: Since 2024
+    note: I moved north to Nankai University for my master’s. Here I design circuits and write software to study how sensors respond to light and touch.
+    zh:
+      city: 天津
+      period: 2024 年至今
+      note: 从南宁北上，我来到南开大学攻读硕士学位。在这里，我设计电路、编写软件，研究传感器如何响应光照和触碰。
 zh:
   title: 个人简历
   nav: 简历

@@ -11,6 +11,7 @@ import Graphic from './components/Graphic.vue'
 import Papers from './components/Papers.vue'
 import Projects from './components/Projects.vue'
 defineProps({ body: Object })
+const EducationMap = defineAsyncComponent(() => import('./components/EducationMap.vue'))
 const VisitorMap = defineAsyncComponent(() => import('./components/VisitorMap.vue'))
 const { site, language, t } = useContent()
 const route = useRoute()
@@ -82,6 +83,7 @@ const related = computed(() => (page.value.related || []).map(slug => site.value
         <h1>{{ page.title }}</h1>
         <a v-if="page.pdf" class="primary" :href="asset(page.pdf)" download>{{ t('Download CV (PDF)','下载英文简历 (PDF)') }} ↓</a>
       </div>
+      <EducationMap v-if="page.key === 'cv' && page.journey?.length" :stops="page.journey"/>
       <div class="prose" v-html="page.html"></div>
       <div v-if="page.emails || page.email" class="emails">
         <a v-for="address in page.emails || [page.email]" :key="address" class="email" :href="'mailto:' + address">{{ address }} ↗</a>

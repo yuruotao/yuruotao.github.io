@@ -16,8 +16,14 @@ The website reads files under `content/`. Edit them locally or directly in GitHu
 | Individual data sources | `content/projects/data/<slug>.md` |
 | Publication introduction and homepage selection size | `content/publications.md` |
 | Each paper's citation, summary and page | `content/publications/<slug>.md` |
-| Education, awards, scores and PDF URL | `content/cv.md` |
+| Education map, degrees, awards, scores and PDF URL | `content/cv.md` |
 | Public email addresses (`emails` list) and affiliation | `content/contact.md` |
+
+## CV map
+
+Edit `journey` at the top of `content/cv.md` in travel order. Copy a stop to add a city anywhere in the world. Enter decimal latitude and longitude (negative for south and west), city, period and note. Put translations under `zh`. The map automatically fits all stops. The PDF is independent of the map.
+
+The CV map uses the same bundled Natural Earth outlines as the visitor map. City coordinates come from GeoNames for [Shijiazhuang](https://www.geonames.org/1795270/), [Nanning](https://www.geonames.org/1799869/) and [Tianjin](https://www.geonames.org/1792947/).
 
 ## Current research
 
