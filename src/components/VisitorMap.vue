@@ -3,6 +3,7 @@ import { computed, onMounted, onUnmounted, ref } from 'vue'
 import { geoNaturalEarth1, geoPath } from 'd3-geo'
 import { feature } from 'topojson-client'
 import world from 'world-atlas/countries-110m.json'
+import { pages } from '../content'
 import { totals, unavailable, refreshVisitors } from '../visitors'
 
 const props = defineProps({ zh: Boolean })
@@ -13,6 +14,14 @@ const land = countries.features.map(f => path(f))
 const centers = __REGION_CENTERS__
 const locale = computed(() => props.zh ? 'zh-CN' : 'en')
 const number = n => n == null ? '—' : n.toLocaleString(locale.value)
+const topPage = computed(() => {
+  const top = totals.value?.topPage
+  if (!Number.isSafeInteger(top?.views) || top.views < 1) return null
+  const page = pages.find(entry => entry.key === top.key)
+  if (!page) return null
+  const title = page.data[props.zh ? 'zh' : 'en'].title || page.data.en.title || page.slug
+  return { path: page.path, title, views: top.views }
+})
 const selected = ref('')
 const places = computed(() => {
   const names = new Intl.DisplayNames([locale.value], { type: 'region' })
@@ -77,6 +86,17 @@ onUnmounted(() => clearInterval(timer))
       <div><strong>{{ number(totals?.views) }}</strong>{{ zh ? '页面浏览量' : 'Page views' }}</div>
       <div><strong>{{ number(totals?.mobile) }}</strong>{{ zh ? '移动端访客' : 'Mobile visitors' }}</div>
     </div>
+    <div class="most-viewed" aria-live="polite" :aria-busy="!totals && !unavailable">
+      <div>
+        <span>{{ zh ? '浏览量最高的页面' : 'Most viewed page' }}</span>
+        <span v-if="topPage">{{ number(topPage.views) }} {{ zh ? '次浏览' : topPage.views === 1 ? 'view' : 'views' }}</span>
+      </div>
+      <RouterLink v-if="topPage" :to="topPage.path">
+        {{ topPage.title }} <span aria-hidden="true">→</span>
+      </RouterLink>
+      <span v-else-if="totals">{{ zh ? '暂未记录单页浏览量' : 'No individual page views recorded yet' }}</span>
+      <span v-else>—</span>
+    </div>
     <svg viewBox="0 0 520 248" class="world-map" :class="{ zoomed: zoom > 1 }"
       :aria-label="zh ? '按国家或地区查看访客' : 'Visitors by country or region'"
       @pointerdown="down" @pointermove="move" @lostpointercapture="drag = null">
@@ -113,6 +133,8 @@ onUnmounted(() => clearInterval(timer))
       <summary>{{ zh ? '统计方式' : 'How visits are counted' }}</summary>
       <p v-if="zh">独立访客按浏览器估算。本站使用每 30 天更新的随机标识，统计浏览量和移动端访客。地图按最近一次访问的国家或地区汇总。计数器不保存 IP 地址或精确位置，并尊重浏览器的隐私信号。</p>
       <p v-else>Visitors are estimated using a random browser ID that resets every 30 days. Repeat visits add page views. The map shows the latest country or region for each browser. The counter honors privacy signals and stores no IP addresses or precise locations.</p>
+      <p v-if="zh">单页排名按过去 30 天的浏览量计算，不含首页、项目总览和论文总览。系统按天汇总每个页面的浏览量，不记录个人浏览历史。</p>
+      <p v-else>The ranking counts views over the last 30 days, excluding the homepage and the Projects and Publications indexes. Daily counts are stored separately from visitor IDs.</p>
       <a href="https://github.com/mledoze/countries" rel="noopener" target="_blank">{{ zh ? '地区坐标' : 'Region coordinates' }} · mledoze</a>
       · <a href="https://opendatacommons.org/licenses/odbl/1-0/" rel="noopener" target="_blank">ODbL</a>
     </details>

@@ -1,3 +1,4 @@
+import { writeFileSync } from 'node:fs'
 import regions from 'world-countries'
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
@@ -117,5 +118,14 @@ export default defineConfig({
       })),
     }),
   ],
-  ssgOptions: { dirStyle: 'nested', script: 'defer' },
+  ssgOptions: {
+    dirStyle: 'nested', script: 'defer',
+    includedRoutes(paths, routes) {
+      // Give the counter the same published page keys as Vue, excluding indexes.
+      const keys = routes.map(route => route.name)
+        .filter(key => !['index', 'projects', 'publications'].includes(key))
+      writeFileSync('dist/visitor-pages.json', JSON.stringify(keys))
+      return paths
+    },
+  },
 })

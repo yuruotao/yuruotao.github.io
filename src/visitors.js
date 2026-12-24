@@ -22,10 +22,12 @@ function browserToken() {
   return temporary.token
 }
 
-async function requestTotals(record) {
+async function requestTotals(record, page) {
   const res = await fetch(endpoint, {
     method: record ? 'POST' : 'GET',
-    body: record ? browserToken() : undefined,
+    // Plain text keeps cross-origin requests simple. Only send the Vue route
+    // name, never a URL, query string or fragment.
+    body: record ? [browserToken(), page].filter(Boolean).join('\n') : undefined,
     credentials: 'omit', referrerPolicy: 'origin', keepalive: record,
     signal: AbortSignal.timeout(10000),
   })
@@ -36,12 +38,12 @@ async function requestTotals(record) {
   return data
 }
 
-export async function refreshVisitors(record = false) {
+export async function refreshVisitors(record = false, page) {
   const seq = ++latest
   unavailable.value = false
   try {
     // Never retry a write after a network failure. It could already have been saved.
-    const data = await requestTotals(record).catch(error => {
+    const data = await requestTotals(record, page).catch(error => {
       if (record) return requestTotals(false)
       throw error
     })
@@ -53,9 +55,9 @@ export async function refreshVisitors(record = false) {
 
 export function trackVisitors(router, production = import.meta.env.PROD) {
   router.afterEach((to, from, failure) => {
-    if (failure || !to.name || (from.name && to.path === from.path)) return
+    if (failure || !to.name || to.name === from.name) return
     const record = production && live.includes(location.hostname)
       && !navigator.globalPrivacyControl && navigator.doNotTrack !== '1' && !navigator.webdriver
-    if (record || to.name === 'index') void refreshVisitors(record)
+    if (record || to.name === 'index') void refreshVisitors(record, to.name)
   })
 }

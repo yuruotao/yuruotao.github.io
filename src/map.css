@@ -4,6 +4,10 @@
 .map-period,.map-caption,.map-info { color: var(--muted); font-size: .8rem; font-weight: 450 }
 .visitor-totals { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; padding-top: 14px; margin-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: .84rem; line-height: 1.35 }
 .visitor-totals strong { display: block; margin-bottom: .15rem; font: 550 1.9rem/1.2 var(--display); font-variant-numeric: tabular-nums; color: var(--accent); overflow-wrap: anywhere }
+.most-viewed { margin-top: 16px; border-block: 1px solid var(--line); padding: 12px 0; color: var(--muted); font-size: .84rem; line-height: 1.4 }
+.most-viewed > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; margin-bottom: 4px; font-variant-numeric: tabular-nums }
+.most-viewed a { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 12px; color: var(--accent); font-size: .98rem; font-weight: 650; overflow-wrap: anywhere }
+.most-viewed a:hover { text-decoration: underline; text-underline-offset: .2em }
 .world-map { width: 100%; display: block; margin: 15px 0 10px; touch-action: pan-y }
 .world-map.zoomed { cursor: grab; touch-action: none }
 .country { fill: var(--land); stroke: var(--surface); stroke-width: .6 }

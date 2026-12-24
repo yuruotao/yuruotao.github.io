@@ -6,6 +6,9 @@
   NODE_VERSION = "22"
   PYTHON_VERSION = "3.12"
 
+[functions.visitors]
+  included_files = ["dist/visitor-pages.json"]
+
 [[redirects]]
   from = "/old"
   to = "/old-yuruotao.github.io/"
