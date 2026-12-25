@@ -21,6 +21,8 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v7
         with:
           node-version: 22
@@ -41,7 +43,7 @@ jobs:
           key: drive-${{ hashFiles('content/drive-assets.json') }}
       - run: python scripts/cv.py
       - run: npm ci
-      - run: node --test tests/visitors.test.js
+      - run: node --test tests/*.test.js
       - run: npm run build
         env:
           VITE_GA_ID: ${{ vars.VITE_GA_ID }}

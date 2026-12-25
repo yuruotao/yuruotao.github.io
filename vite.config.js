@@ -1,4 +1,4 @@
-import { writeFileSync } from 'node:fs'
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import regions from 'world-countries'
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
@@ -7,8 +7,15 @@ import sanitize from 'sanitize-html'
 import MarkdownIt from 'markdown-it'
 import katex from '@vscode/markdown-it-katex'
 import { parse } from 'yaml'
+import { contentEditDates } from './scripts/edit-dates.js'
 
 const base = process.env.SITE_BASE || '/'
+// Ship only the selected country's names and geometry to the browser.
+const labels = JSON.parse(readFileSync('shared/regions.json', 'utf8'))
+const outlines = JSON.parse(readFileSync('scripts/region-outlines.json', 'utf8'))
+function regionMap(code) {
+  return JSON.stringify({ names: labels[code] ?? {}, outlines: outlines[code] ?? {} })
+}
 const md = new MarkdownIt({ html: false, linkify: true })
 const normalize = md.normalizeLink.bind(md)
 md.normalizeLink = url => normalize(url.replace(/^\/(?!\/)/, base))
@@ -62,9 +69,18 @@ function renderNotes(body, renderer) {
 
 // Compile authored Markdown on the build machine. Keep both languages in one file.
 function contentPlugin() {
+  const dates = contentEditDates()
   return {
     name: 'site-content',
     enforce: 'pre',
+    configureServer(server) {
+      server.middlewares.use('/visitor-regions', (req, res, next) => {
+        const code = req.url.match(/^\/([A-Z]{2})\.json$/)?.[1]
+        if (!code) return next()
+        res.setHeader('Content-Type', 'application/json')
+        res.end(regionMap(code))
+      })
+    },
     transform(source, id) {
       const summaryOnly = id.endsWith('.md?summary')
       if (!id.endsWith('.md') && !summaryOnly) return
@@ -92,6 +108,7 @@ function contentPlugin() {
         return { code: 'const body = ' + body + '; export default { en: body, zh: body }', map: null }
       }
       const entry = {
+        edited: dates.get(id.split('/content/').at(-1).replace(/\.md(?:\?summary)?$/, '')),
         en: render(en, fields),
         zh: render(chinese?.trim() || en, { ...fields, ...zh }),
       }
@@ -125,6 +142,8 @@ export default defineConfig({
       const keys = routes.map(route => route.name)
         .filter(key => !['index', 'projects', 'publications'].includes(key))
       writeFileSync('dist/visitor-pages.json', JSON.stringify(keys))
+      mkdirSync('dist/visitor-regions', { recursive: true })
+      for (const { cca2 } of regions) writeFileSync('dist/visitor-regions/' + cca2 + '.json', regionMap(cca2))
       return paths
     },
   },

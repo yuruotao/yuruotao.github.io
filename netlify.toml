@@ -1,5 +1,10 @@
 [build]
-  command = "python3 scripts/cv.py && npm run build"
+  command = """
+    if [ "$(git rev-parse --is-shallow-repository)" = true ]; then
+      git fetch --unshallow --no-tags origin || exit 1
+    fi
+    python3 scripts/cv.py && npm run build
+  """
   publish = "dist"
 
 [build.environment]

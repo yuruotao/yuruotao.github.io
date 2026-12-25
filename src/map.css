@@ -8,18 +8,36 @@
 .most-viewed > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; margin-bottom: 4px; font-variant-numeric: tabular-nums }
 .most-viewed a { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 12px; color: var(--accent); font-size: .98rem; font-weight: 650; overflow-wrap: anywhere }
 .most-viewed a:hover { text-decoration: underline; text-underline-offset: .2em }
+.most-viewed .last-edited { margin-top: 5px; font-size: .76rem }
+.map-toolbar { display: flex; align-items: center; gap: 16px; margin-top: 12px; font-size: .85rem }
+.map-toolbar > button { min-height: 32px; color: var(--muted); font-weight: 550; border-bottom: 2px solid transparent }
+.map-toolbar > button:hover,.map-toolbar > button[aria-pressed=true] { color: var(--accent) }
+.map-toolbar > button[aria-pressed=true] { border-color: currentColor }
 .world-map { width: 100%; display: block; margin: 15px 0 10px; touch-action: pan-y }
 .world-map.zoomed { cursor: grab; touch-action: none }
 .country { fill: var(--land); stroke: var(--surface); stroke-width: .6 }
+.province,.province-pin { fill-rule: evenodd; fill: var(--land); stroke: var(--surface); stroke-width: 1; vector-effect: non-scaling-stroke }
+.province.visited { cursor: pointer; fill: var(--accent) }
+.province.visited:hover { fill-opacity: 1 }
+.province.selected { fill: none; stroke: var(--ink); stroke-width: 1.35 }
+.province-pin { fill: var(--bg); stroke: var(--ink) }
+.province-summary { display: grid; gap: 8px }
+.province-summary [aria-live] { color: var(--ink); font-weight: 600; font-size: .9rem }
+.province-list { display: flex; flex-wrap: wrap; gap: 5px; max-height: 150px; overflow: auto }
+.province-list button { display: flex; align-items: center; gap: 6px; border: 1px solid var(--line); padding: 4px 8px; border-radius: 3px; font-size: .8rem; min-height: 32px; overflow-wrap: anywhere }
+.province-list button[aria-pressed=true] { border-color: var(--accent); color: var(--accent) }
+.province-list button:focus-visible { outline-offset: -2px }
+.swatch { width: 8px; height: 8px; border-radius: 50%; background: var(--accent) }
 .marker-halo,.marker-core { fill: var(--accent) }
 .marker-core { stroke: var(--surface); stroke-width: 1.2 }
 .marker-halo { opacity: .15 }
 .map-marker { cursor: pointer }
-.map-marker[aria-pressed=true] .marker-halo,.map-marker:hover .marker-halo { opacity: .35 }
+.map-marker:hover .marker-halo,.map-marker:focus-visible .marker-halo { opacity: .35 }
 .map-controls { margin-left: auto; gap: 4px }
 .map-controls button { width: 32px; height: 32px; border: 1px solid var(--line); background: var(--bg); font-size: 1rem; border-radius: 3px }
 .map-controls button:disabled { cursor: default; color: var(--muted); opacity: .55 }
-.map-caption select { padding: 4px 0; font: inherit; min-width: 0; max-width: 75%; color: var(--ink); background: var(--surface); border: none; cursor: pointer }
+.country-picker { margin-top: 6px; font-size: .86rem }
+.map-caption select { padding: 4px 0; font: inherit; min-width: 0; width: 100%; color: var(--ink); cursor: pointer; background: var(--surface); border: none }
 .map-caption .link { margin-left: 6px }
 .map-info { font-size: .75rem; margin-top: .55rem }
 .map-info summary { width: fit-content; cursor: pointer }

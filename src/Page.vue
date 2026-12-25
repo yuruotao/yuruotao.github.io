@@ -10,6 +10,7 @@ import Tags from './components/Tags.vue'
 import Graphic from './components/Graphic.vue'
 import Papers from './components/Papers.vue'
 import Projects from './components/Projects.vue'
+import LastEdited from './components/LastEdited.vue'
 defineProps({ body: Object })
 const EducationMap = defineAsyncComponent(() => import('./components/EducationMap.vue'))
 const VisitorMap = defineAsyncComponent(() => import('./components/VisitorMap.vue'))
@@ -55,7 +56,10 @@ const related = computed(() => (page.value.related || []).map(slug => site.value
 
     <Publication v-else-if="page.slug && page.section === 'publications'" :paper="page"/>
     <article v-else-if="page.slug" class="inner detail">
-      <RouterLink class="link" :to="site[page.parent].path">← {{ site[page.parent].title }}</RouterLink>
+      <div class="detail-meta">
+        <RouterLink class="link" :to="site[page.parent].path">← {{ site[page.parent].title }}</RouterLink>
+        <LastEdited :date="page.edited"/>
+      </div>
       <h1>{{ page.title }}</h1>
       <div class="venue">{{ [page.journal, page.year, page.status].filter(Boolean).join(' · ') }}</div>
       <Tags :item="page"/>
@@ -80,7 +84,10 @@ const related = computed(() => (page.value.related || []).map(slug => site.value
 
     <section v-else class="inner" :class="page.key">
       <div class="page-heading">
-        <h1>{{ page.title }}</h1>
+        <div>
+          <h1>{{ page.title }}</h1>
+          <LastEdited v-if="page.key === 'cv' || page.key === 'contact'" :date="page.edited"/>
+        </div>
         <a v-if="page.pdf" class="primary" :href="asset(page.pdf)" download>{{ t('Download CV (PDF)','下载英文简历 (PDF)') }} ↓</a>
       </div>
       <EducationMap v-if="page.key === 'cv' && page.journey?.length" :stops="page.journey"/>

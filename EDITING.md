@@ -2,6 +2,8 @@
 
 The website reads files under `content/`. Edit them locally or directly in GitHub, then commit the changes.
 
+**Last edited** on an individual page and in the homepage visitor widget comes from the latest Git commit to that page’s Markdown. A project collection also reflects changes to the Markdown entries it displays, including additions and removals. Building the site, changing its style or replacing a linked PDF alone leaves the date unchanged. Both production builds use full Git history. No date field is needed.
+
 | What to change | File |
 | --- | --- |
 | Name, portrait, role, introductory paragraphs | `content/index.md` |
@@ -117,9 +119,15 @@ The homepage shows the current UTC day and the preceding 29 days. Each successfu
 
 **Most viewed page** uses the same 30-day window. It counts each published page separately, excluding the homepage and the Projects and Publications indexes. Each build generates `dist/visitor-pages.json` from the Vue routes for the Netlify function. Deleted pages drop out of the ranking. Ties resolve by page key. The widget links to the winning page using its current title in the selected language. Views recorded before page counting began contribute only to site totals.
 
-Unique visitors are estimates. Each browser on each domain generates a random ID that expires after 30 days. Clearing local storage, changing domains or using another browser can count someone again. The counter skips known bots and honors Do Not Track and Global Privacy Control. The app stores a one-way digest of that random ID, the last UTC day seen, a mobile flag and the most recent country or region. Page counts are daily aggregates separate from browser records. It drops expired rows on the next counted visit. It never saves raw IP addresses, phone numbers, precise coordinates, full user agents or browsing histories. Only aggregate counts leave the API.
+Select a country marker, choose a country in the menu, or use **+** to open a regional map. The first zoom from the world view opens the most visited country. Select a state or province to center further zooms on it. Use **World** to return.
 
-Run `node --test tests/visitors.test.js` for isolated tests. Opening the API in a browser is read-only. Region centers come from [World Countries](https://github.com/mledoze/countries) under [ODbL](https://opendatacommons.org/licenses/odbl/1-0/).
+The counter uses the subdivision from [Netlify’s request context](https://github.com/netlify/context-and-tools/blob/main/skills/netlify-functions/SKILL.md). Each browser contributes to at most one subdivision in its latest country. Older visits and unrecognized locations appear under **Region unavailable**. Network routing and VPNs can affect these estimates. A known subdivision without an outline still appears in the list.
+
+The browser fetches one local file for the selected country. To regenerate the source data, run `python3 scripts/prepare_regions.py INPUT_DIRECTORY` with Shapely 2.1 and PyProj 3.7 installed. Supply [Natural Earth Admin 1](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_admin_1_states_provinces.geojson) as `world.geojson` and [Unicode CLDR subdivision names](https://github.com/unicode-org/cldr/tree/main/common/subdivisions) as `en.xml` and `zh.xml`. Keep the [Unicode license](public/unicode-license.txt) with these assets. Normal builds use the committed names and outlines.
+
+Unique visitors are estimates. Each browser on each domain generates a random ID that expires after 30 days. Clearing local storage, changing domains or using another browser can count someone again. The counter skips known bots and honors Do Not Track and Global Privacy Control. The app stores a one-way digest of that random ID, the last UTC day seen, a mobile flag and the most recent country or region, including a recognized state or province code when available. Page counts are daily aggregates separate from browser records. It drops expired rows on the next counted visit. It never saves raw IP addresses, cities, phone numbers, precise coordinates, full user agents or browsing histories. Only aggregate counts leave the API.
+
+Run `node --test tests/*.test.js` for isolated tests. Opening the API in a browser is read-only. Region centers come from [World Countries](https://github.com/mledoze/countries) under [ODbL](https://opendatacommons.org/licenses/odbl/1-0/).
 
 ## Add a paper
 

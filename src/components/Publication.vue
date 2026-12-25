@@ -3,6 +3,7 @@ import { asset, useContent } from '../content'
 import Authors from './Authors.vue'
 import Tags from './Tags.vue'
 import PdfReader from './PdfReader.vue'
+import LastEdited from './LastEdited.vue'
 
 defineProps({ paper: Object })
 const { site, t } = useContent()
@@ -10,7 +11,10 @@ const { site, t } = useContent()
 
 <template>
   <article class="inner publication">
-    <RouterLink class="link" to="/publications/">← {{ site.publications.title }}</RouterLink>
+    <div class="detail-meta">
+      <RouterLink class="link" to="/publications/">← {{ site.publications.title }}</RouterLink>
+      <LastEdited :date="paper.edited"/>
+    </div>
     <div class="venue">{{ [paper.journal, paper.citation, paper.year, paper.status].filter(Boolean).join(' · ') }}</div>
     <h1>{{ paper.title }}</h1>
     <Authors :names="paper.authors"/>

@@ -104,6 +104,8 @@ div.projects { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); ga
 .inner { padding: 70px 0 90px; min-height: 72vh }
 .inner > .prose { margin: 20px 0 40px; max-width: 68ch; font-size: 1.09rem }
 .detail,.cv { max-width: 900px; margin: auto }
+.detail-meta { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 4px 16px }
+.page-heading .last-edited { margin-top: .5rem }
 .detail h1 { font-size: clamp(2rem,4vw,3.6rem); margin: .75em 0 .5em; letter-spacing: -.035em }
 .detail .band { margin-top: 45px; padding-bottom: 0 }
 .options { gap: 8px; flex-wrap: wrap; margin-bottom: 12px }

@@ -15,7 +15,7 @@ const entries = Object.entries({ ...files, ...summaries }).map(([file, data]) =>
   const section = parts[0]
   const slug = parts.length > 1 ? parts.at(-1) : null
   const parent = parts.slice(0,-1).join('/')
-  return { key, section, slug, parent, data, load: articles[file], path: key === 'index' ? '/' : '/' + key + '/' }
+  return { key, section, slug, parent, data, edited: data.edited, load: articles[file], path: key === 'index' ? '/' : '/' + key + '/' }
 })
 
 // These collections display their entries on the parent page only.
